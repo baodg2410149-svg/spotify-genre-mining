@@ -2,7 +2,6 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-orange)
-![Course](https://img.shields.io/badge/USTH-ML%20%26%20Data%20Mining-green)
 
 **Can audio features alone tell music genres apart?**
 
@@ -80,24 +79,19 @@ Once they have all run, any step can be rerun on its own.
 
 ---
 
-## Pipeline
+## Methods
 
-| Step | Lecture | What it does | Owner |
-|---|---|---|---|
-| `prep` | DM1, DM2 | Cleaning, duplicate removal, two genre sets, shared folds, scaling comparison | Nguyễn Phú Nam Hải |
-| `eda` | DM2, DM3 | Genre fingerprint, feature distributions, correlations | Nguyễn Phú Nam Hải |
-| `pca` | DM3 | PCA from the covariance matrix, checked against SVD | Bùi Tuấn Nghĩa |
-| `fs` | DM2.5 | Variance, Laplacian score, forward/backward search, Random Forest and L1 importance | Bùi Tuấn Nghĩa |
-| `cluster` | DM3 | K-means, AHC (single, complete) | Nguyễn Sỹ Nam |
-| | | DBSCAN, SOM, evaluation indices | Vũ Anh Quân |
-| `classify` | DM4 | k-NN, Perceptron, SVM, cross-validation | Dương Gia Bảo |
-| | DM5 | Decision Tree, bagging, Random Forest | Chu Ngọc Minh Khôi |
-| `cross` | all | Clustering vs classification, distinct vs rock-family genres | Chu Ngọc Minh Khôi |
-| `demo` | DM1, DM2 | Nearest-track recommender (cosine vs Euclidean) | Nguyễn Phú Nam Hải |
+- **Data preparation:** cleaning, duplicate removal, z-score vs min-max scaling
+- **Exploration:** genre fingerprints, feature distributions, correlations
+- **Dimensionality reduction:** PCA from the covariance matrix, checked against SVD
+- **Feature selection:** variance and Laplacian score filters, forward and backward search, Random Forest and L1 importance
+- **Clustering:** K-means, AHC (single and complete linkage), DBSCAN, Self-Organizing Map
+- **Clustering evaluation:** accuracy, MI, NMI, Rand, Jaccard, Davies–Bouldin, Dunn
+- **Classification:** k-NN, Perceptron, SVM (linear, polynomial, RBF), Decision Tree, bagging, Random Forest, 5-fold cross-validation
+- **Cross-analysis:** genre pairs merged by clustering vs genre pairs confused by the classifier
 
-**Written from scratch** from the lecture formulas: PCA, K-means, SOM, all clustering indices
-(accuracy, MI, NMI, Rand, Jaccard, Davies–Bouldin, Dunn), Laplacian score, forward and backward
-search, the cross-analysis. Our indices reproduce the lecture's 10-object example
+**Written from scratch:** PCA, K-means, SOM, all clustering indices, Laplacian score, forward and
+backward search, and the cross-analysis. Our indices reproduce the lecture's 10-object example
 (Acc 0.9, MI 6.954, NMI 0.563, Rand 0.711, Jaccard 0.434).
 **From libraries:** AHC linkage (SciPy); DBSCAN, k-NN, Perceptron, SVM, trees and forests (scikit-learn).
 
