@@ -1,0 +1,7 @@
+genre,precision,recall,support
+rock,0.2963,0.0917,349
+alt-rock,0.2425,0.1429,511
+indie,0.5546,0.764,678
+punk,0.3704,0.3624,745
+grunge,0.4613,0.5915,776
+hard-rock,0.421,0.4161,685

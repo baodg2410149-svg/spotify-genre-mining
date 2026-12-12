@@ -1,0 +1,6 @@
+classifier_genre_a,classifier_genre_b,classifier_confusion_rate,clustering_genre_a,clustering_genre_b,clustering_co_clustering_rate
+punk,grunge,0.2121,rock,alt-rock,0.2856
+grunge,hard-rock,0.1901,alt-rock,hard-rock,0.2832
+rock,indie,0.1773,grunge,hard-rock,0.2781
+punk,hard-rock,0.1648,alt-rock,punk,0.2647
+alt-rock,punk,0.1531,alt-rock,grunge,0.2622

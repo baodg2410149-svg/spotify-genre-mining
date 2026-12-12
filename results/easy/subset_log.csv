@@ -1,0 +1,4 @@
+step,rows
+rows in chosen genres,7996
+after removing 104 songs listed under several genres,7601
+after removing repeated copies of the same song,5583

@@ -1,0 +1,1 @@
+SOM + K-means on nodes (full), NMI = 0.074

@@ -1,0 +1,16 @@
+genre_a,genre_b,co_clustering_rate,confusion_rate
+punk,grunge,0.2341,0.2121
+grunge,hard-rock,0.2781,0.1901
+rock,indie,0.2477,0.1773
+punk,hard-rock,0.2539,0.1648
+alt-rock,punk,0.2647,0.1531
+alt-rock,indie,0.1866,0.1347
+alt-rock,grunge,0.2622,0.1191
+alt-rock,hard-rock,0.2832,0.1189
+rock,alt-rock,0.2856,0.1027
+rock,punk,0.2542,0.101
+indie,punk,0.1647,0.0855
+indie,hard-rock,0.1661,0.0726
+rock,grunge,0.2113,0.0698
+rock,hard-rock,0.2582,0.0632
+indie,grunge,0.1418,0.0508

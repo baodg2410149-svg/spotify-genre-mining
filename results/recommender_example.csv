@@ -1,0 +1,11 @@
+query,metric,rank,track_name,artists,genre,distance
+River Flows In You - Yiruma (classical),cosine,1,Heartbreak Anniversary - Piano Arrangement,The Theorist,piano,0.0056
+River Flows In You - Yiruma (classical),cosine,2,Where Is My Mind,Maxence Cyrin,ambient,0.0079
+River Flows In You - Yiruma (classical),cosine,3,Sea Of Colors,Airship Express,sleep,0.0088
+River Flows In You - Yiruma (classical),cosine,4,Mondegreen,Dominique Marais,piano,0.0089
+River Flows In You - Yiruma (classical),cosine,5,Starlights,White Noise for Babies,sleep,0.01
+River Flows In You - Yiruma (classical),euclidean,1,Where Is My Mind,Maxence Cyrin,ambient,0.6216
+River Flows In You - Yiruma (classical),euclidean,2,Sea Of Colors,Airship Express,sleep,0.6439
+River Flows In You - Yiruma (classical),euclidean,3,The Last Day of April,Ann Sweeten,new-age,0.6954
+River Flows In You - Yiruma (classical),euclidean,4,Starlights,White Noise for Babies,sleep,0.7063
+River Flows In You - Yiruma (classical),euclidean,5,Mer de velours,Maxence Cyrin,ambient,0.7229

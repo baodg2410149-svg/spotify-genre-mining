@@ -1,0 +1,3 @@
+subset,pairs,pearson_r_pairs,p_value_pairs,top5_overlap,pearson_r_genres,p_value_genres,best_clustering,best_classifier
+easy,28,0.6916,0.0,2,0.0842,0.8428,"K-means (own code) (full), NMI = 0.280","Random Forest / bagging (RF, 300 trees, m=sqrt(d)), accuracy = 0.685"
+hard,15,0.4738,0.0744,2,0.5075,0.3041,"SOM + K-means on nodes (full), NMI = 0.074","Random Forest / bagging (RF, 300 trees, m=sqrt(d)), accuracy = 0.437"

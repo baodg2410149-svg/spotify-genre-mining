@@ -1,0 +1,3 @@
+model,setting,acc_song_grouped_folds,acc_artist_grouped_folds
+k-NN,"k=15, manhattan",0.6199,0.5754
+Random Forest / bagging,"RF, 300 trees, m=sqrt(d)",0.6846,0.6252

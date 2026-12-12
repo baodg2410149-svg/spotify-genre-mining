@@ -1,0 +1,7 @@
+genre,cluster_coherence,classifier_recall
+rock,0.447,0.0917
+alt-rock,0.4149,0.1429
+indie,0.4897,0.764
+punk,0.3799,0.3624
+grunge,0.5039,0.5915
+hard-rock,0.3752,0.4161

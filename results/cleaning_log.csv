@@ -1,0 +1,4 @@
+step,rows
+raw rows,114000
+after dropping rows with missing values,113999
+after dropping duration = 0 or tempo = 0,113842

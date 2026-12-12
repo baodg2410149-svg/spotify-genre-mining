@@ -1,0 +1,13 @@
+step,feature_removed,n_features,accuracy
+0,-,12,0.39
+1,instrumentalness,11,0.3878
+2,explicit,10,0.395
+3,mode,9,0.3897
+4,liveness,8,0.3905
+5,speechiness,7,0.3894
+6,tempo,6,0.3868
+7,valence,5,0.3811
+8,loudness,4,0.3731
+9,danceability,3,0.36
+10,energy,2,0.3443
+11,duration_min,1,0.3144

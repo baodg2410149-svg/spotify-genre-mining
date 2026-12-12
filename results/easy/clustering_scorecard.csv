@@ -1,0 +1,9 @@
+algorithm,space,note,n_clusters,noise_share,accuracy,mi_bits,nmi,rand,jaccard,davies_bouldin,dunn
+K-means (own code),full,all tracks,8,0.0,0.369,0.7712,0.2795,0.7766,0.1818,1.4471,0.1238
+K-means (own code),pca,all tracks,8,0.0,0.3582,0.7482,0.2697,0.7735,0.171,1.3832,0.1153
+AHC single linkage,full,sample of 3000,8,0.0,0.128,0.0089,0.0256,0.1297,0.1246,0.3414,0.353
+AHC complete linkage,full,sample of 3000,8,0.0,0.2787,0.5551,0.2516,0.6024,0.1608,1.1059,0.3629
+AHC single linkage,pca,sample of 3000,8,0.0,0.128,0.0089,0.0256,0.1297,0.1246,0.306,0.3525
+AHC complete linkage,pca,sample of 3000,8,0.0,0.281,0.5712,0.2574,0.6189,0.1688,1.0226,0.3938
+DBSCAN,pca,all tracks,2,0.0106,0.1954,0.0706,0.0607,0.2482,0.1311,1.251,0.3963
+SOM + K-means on nodes,full,all tracks,8,0.0,0.3613,0.75,0.2692,0.7724,0.1699,1.5507,0.0997

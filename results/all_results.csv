@@ -1,0 +1,755 @@
+subset,step,method,setting,feature_set,metric,mean,std
+easy,prep,kNN(k=15),scaling=none,full,accuracy,0.39674387039015796,0.020173484207026582
+easy,prep,kNN(k=15),scaling=none,full,precision_macro,0.38617349586448774,0.01997926286895541
+easy,prep,kNN(k=15),scaling=none,full,recall_macro,0.37294614590654396,0.017750554307686482
+easy,prep,kNN(k=15),scaling=min-max,full,accuracy,0.5851705316660409,0.014089246380530109
+easy,prep,kNN(k=15),scaling=min-max,full,precision_macro,0.5590998516075653,0.009023313015635198
+easy,prep,kNN(k=15),scaling=min-max,full,recall_macro,0.5483397594558852,0.012140123233184237
+easy,prep,kNN(k=15),scaling=z-score,full,accuracy,0.6005734125265128,0.010542792614653518
+easy,prep,kNN(k=15),scaling=z-score,full,precision_macro,0.5775654793719407,0.011034812040918145
+easy,prep,kNN(k=15),scaling=z-score,full,recall_macro,0.5644212528373472,0.009394078615822386
+hard,prep,kNN(k=15),scaling=none,full,accuracy,0.28044737011202103,0.01314692742948518
+hard,prep,kNN(k=15),scaling=none,full,precision_macro,0.25673940035463355,0.02854046468735872
+hard,prep,kNN(k=15),scaling=none,full,recall_macro,0.25284396212310256,0.013437681632669127
+hard,prep,kNN(k=15),scaling=min-max,full,accuracy,0.37366899181082797,0.011258716970456866
+hard,prep,kNN(k=15),scaling=min-max,full,precision_macro,0.33057854306469436,0.01528945997004233
+hard,prep,kNN(k=15),scaling=min-max,full,recall_macro,0.33537061209810576,0.011237955128305735
+hard,prep,kNN(k=15),scaling=z-score,full,accuracy,0.38996058916344783,0.016747199440935768
+hard,prep,kNN(k=15),scaling=z-score,full,precision_macro,0.353270931409324,0.019039550713881054
+hard,prep,kNN(k=15),scaling=z-score,full,recall_macro,0.35229528227490114,0.015756221100829314
+easy,feature_selection,kNN(k=15),forward-selected 9 features,selected,accuracy,0.6249312514640148,
+hard,feature_selection,kNN(k=15),forward-selected 6 features,selected,accuracy,0.38675952964023336,
+easy,clustering,K-means (own code),all tracks,full,nmi,0.2795123335241592,
+easy,clustering,K-means (own code),all tracks,full,rand,0.7765633542425107,
+easy,clustering,K-means (own code),all tracks,full,jaccard,0.18176987577398898,
+easy,clustering,K-means (own code),all tracks,full,accuracy,0.368977252373276,
+easy,clustering,K-means (own code),all tracks,full,davies_bouldin,1.447116224437056,
+easy,clustering,K-means (own code),all tracks,full,dunn,0.12380847001194116,
+easy,clustering,K-means (own code),all tracks,pca,nmi,0.2697342095107114,
+easy,clustering,K-means (own code),all tracks,pca,rand,0.7735388042974549,
+easy,clustering,K-means (own code),all tracks,pca,jaccard,0.1710013402574093,
+easy,clustering,K-means (own code),all tracks,pca,accuracy,0.35823034210997673,
+easy,clustering,K-means (own code),all tracks,pca,davies_bouldin,1.383219442349933,
+easy,clustering,K-means (own code),all tracks,pca,dunn,0.11530217279131083,
+easy,clustering,AHC single linkage,sample of 3000,full,nmi,0.025619159266213644,
+easy,clustering,AHC single linkage,sample of 3000,full,rand,0.12971190396798932,
+easy,clustering,AHC single linkage,sample of 3000,full,jaccard,0.12460881215738921,
+easy,clustering,AHC single linkage,sample of 3000,full,accuracy,0.128,
+easy,clustering,AHC single linkage,sample of 3000,full,davies_bouldin,0.34138687155132713,
+easy,clustering,AHC single linkage,sample of 3000,full,dunn,0.3530464910569174,
+easy,clustering,AHC complete linkage,sample of 3000,full,nmi,0.2516021749679916,
+easy,clustering,AHC complete linkage,sample of 3000,full,rand,0.6024499277536957,
+easy,clustering,AHC complete linkage,sample of 3000,full,jaccard,0.16075463516753427,
+easy,clustering,AHC complete linkage,sample of 3000,full,accuracy,0.2786666666666667,
+easy,clustering,AHC complete linkage,sample of 3000,full,davies_bouldin,1.1058867555103284,
+easy,clustering,AHC complete linkage,sample of 3000,full,dunn,0.3628855527354109,
+easy,clustering,AHC single linkage,sample of 3000,pca,nmi,0.025619159266213644,
+easy,clustering,AHC single linkage,sample of 3000,pca,rand,0.12971190396798932,
+easy,clustering,AHC single linkage,sample of 3000,pca,jaccard,0.12460881215738921,
+easy,clustering,AHC single linkage,sample of 3000,pca,accuracy,0.128,
+easy,clustering,AHC single linkage,sample of 3000,pca,davies_bouldin,0.30604714961462365,
+easy,clustering,AHC single linkage,sample of 3000,pca,dunn,0.3524984414479679,
+easy,clustering,AHC complete linkage,sample of 3000,pca,nmi,0.25739407893525285,
+easy,clustering,AHC complete linkage,sample of 3000,pca,rand,0.6189054129154162,
+easy,clustering,AHC complete linkage,sample of 3000,pca,jaccard,0.1687505030590841,
+easy,clustering,AHC complete linkage,sample of 3000,pca,accuracy,0.281,
+easy,clustering,AHC complete linkage,sample of 3000,pca,davies_bouldin,1.022572490707193,
+easy,clustering,AHC complete linkage,sample of 3000,pca,dunn,0.3938304710534208,
+easy,clustering,DBSCAN,all tracks,pca,nmi,0.06068510569200984,
+easy,clustering,DBSCAN,all tracks,pca,rand,0.24818040228458801,
+easy,clustering,DBSCAN,all tracks,pca,jaccard,0.1311411577963217,
+easy,clustering,DBSCAN,all tracks,pca,accuracy,0.1954146516209923,
+easy,clustering,DBSCAN,all tracks,pca,davies_bouldin,1.2509643757839395,
+easy,clustering,DBSCAN,all tracks,pca,dunn,0.3963238442734252,
+easy,clustering,SOM + K-means on nodes,all tracks,full,nmi,0.26915614954844347,
+easy,clustering,SOM + K-means on nodes,all tracks,full,rand,0.7724001939911641,
+easy,clustering,SOM + K-means on nodes,all tracks,full,jaccard,0.16990761654429234,
+easy,clustering,SOM + K-means on nodes,all tracks,full,accuracy,0.3612753000179115,
+easy,clustering,SOM + K-means on nodes,all tracks,full,davies_bouldin,1.5507141253160257,
+easy,clustering,SOM + K-means on nodes,all tracks,full,dunn,0.09974187149138132,
+hard,clustering,K-means (own code),all tracks,full,nmi,0.06224122626718338,
+hard,clustering,K-means (own code),all tracks,full,rand,0.7032360691524464,
+hard,clustering,K-means (own code),all tracks,full,jaccard,0.12838665975879454,
+hard,clustering,K-means (own code),all tracks,full,accuracy,0.3108974358974359,
+hard,clustering,K-means (own code),all tracks,full,davies_bouldin,1.692569584552927,
+hard,clustering,K-means (own code),all tracks,full,dunn,0.18261255644528976,
+hard,clustering,K-means (own code),all tracks,pca,nmi,0.061402283125798096,
+hard,clustering,K-means (own code),all tracks,pca,rand,0.7032289333251128,
+hard,clustering,K-means (own code),all tracks,pca,jaccard,0.12813107693700992,
+hard,clustering,K-means (own code),all tracks,pca,accuracy,0.3108974358974359,
+hard,clustering,K-means (own code),all tracks,pca,davies_bouldin,1.5565786601315377,
+hard,clustering,K-means (own code),all tracks,pca,dunn,0.1849895006681913,
+hard,clustering,AHC single linkage,sample of 2849,full,nmi,0.018240046261208773,
+hard,clustering,AHC single linkage,sample of 2849,full,rand,0.17099337043157267,
+hard,clustering,AHC single linkage,sample of 2849,full,jaccard,0.1685884722319387,
+hard,clustering,AHC single linkage,sample of 2849,full,accuracy,0.1769041769041769,
+hard,clustering,AHC single linkage,sample of 2849,full,davies_bouldin,0.43028102911448096,
+hard,clustering,AHC single linkage,sample of 2849,full,dunn,0.44196570472665936,
+hard,clustering,AHC complete linkage,sample of 2849,full,nmi,0.055372290572541276,
+hard,clustering,AHC complete linkage,sample of 2849,full,rand,0.5687968082631004,
+hard,clustering,AHC complete linkage,sample of 2849,full,jaccard,0.1508019993796234,
+hard,clustering,AHC complete linkage,sample of 2849,full,accuracy,0.26535626535626533,
+hard,clustering,AHC complete linkage,sample of 2849,full,davies_bouldin,1.8591543368596126,
+hard,clustering,AHC complete linkage,sample of 2849,full,dunn,0.20170859858059806,
+hard,clustering,AHC single linkage,sample of 2849,pca,nmi,0.012849928955939383,
+hard,clustering,AHC single linkage,sample of 2849,pca,rand,0.2551777481552762,
+hard,clustering,AHC single linkage,sample of 2849,pca,jaccard,0.1641302459594121,
+hard,clustering,AHC single linkage,sample of 2849,pca,accuracy,0.18813618813618813,
+hard,clustering,AHC single linkage,sample of 2849,pca,davies_bouldin,0.758949780039639,
+hard,clustering,AHC single linkage,sample of 2849,pca,dunn,0.3224295835476922,
+hard,clustering,AHC complete linkage,sample of 2849,pca,nmi,0.04377896894239401,
+hard,clustering,AHC complete linkage,sample of 2849,pca,rand,0.57022767696925,
+hard,clustering,AHC complete linkage,sample of 2849,pca,jaccard,0.14640300554875058,
+hard,clustering,AHC complete linkage,sample of 2849,pca,accuracy,0.257985257985258,
+hard,clustering,AHC complete linkage,sample of 2849,pca,davies_bouldin,1.9774440501503132,
+hard,clustering,AHC complete linkage,sample of 2849,pca,dunn,0.2029242201331789,
+hard,clustering,DBSCAN,all tracks,pca,nmi,0.012078737163271534,
+hard,clustering,DBSCAN,all tracks,pca,rand,0.29387634695876746,
+hard,clustering,DBSCAN,all tracks,pca,jaccard,0.16819416342968485,
+hard,clustering,DBSCAN,all tracks,pca,accuracy,0.2206196581196581,
+hard,clustering,DBSCAN,all tracks,pca,davies_bouldin,1.3745957256257832,
+hard,clustering,DBSCAN,all tracks,pca,dunn,0.3470239764014211,
+hard,clustering,SOM + K-means on nodes,all tracks,full,nmi,0.07431274290932773,
+hard,clustering,SOM + K-means on nodes,all tracks,full,rand,0.6880461762241084,
+hard,clustering,SOM + K-means on nodes,all tracks,full,jaccard,0.14060238055359628,
+hard,clustering,SOM + K-means on nodes,all tracks,full,accuracy,0.3293269230769231,
+hard,clustering,SOM + K-means on nodes,all tracks,full,davies_bouldin,1.8759828320600096,
+hard,clustering,SOM + K-means on nodes,all tracks,full,dunn,0.17381173392020932,
+easy,classification,k-NN,"k=1, euclidean",full,accuracy,0.5532854901281274,0.009322371426496789
+easy,classification,k-NN,"k=1, euclidean",full,precision_macro,0.5260152282758099,0.013678068070023527
+easy,classification,k-NN,"k=1, euclidean",full,recall_macro,0.5231764568060545,0.01296758788278971
+easy,classification,k-NN,"k=1, euclidean",full,auc_macro_ovr,0.7297491574307273,0.007175806900171165
+easy,classification,k-NN,"k=3, euclidean",full,accuracy,0.5685126891988589,0.009525829601074008
+easy,classification,k-NN,"k=3, euclidean",full,precision_macro,0.5478643004741984,0.011293787146341912
+easy,classification,k-NN,"k=3, euclidean",full,recall_macro,0.5319936139629992,0.009626313816595572
+easy,classification,k-NN,"k=3, euclidean",full,auc_macro_ovr,0.8259106639569547,0.005156008500179118
+easy,classification,k-NN,"k=5, euclidean",full,accuracy,0.5871400929910187,0.008270172979727215
+easy,classification,k-NN,"k=5, euclidean",full,precision_macro,0.5627211310035839,0.007566243273078133
+easy,classification,k-NN,"k=5, euclidean",full,recall_macro,0.5491741947151609,0.008552612108042885
+easy,classification,k-NN,"k=5, euclidean",full,auc_macro_ovr,0.8555314836918824,0.006761577898089796
+easy,classification,k-NN,"k=9, euclidean",full,accuracy,0.6009334398654872,0.007586333096225505
+easy,classification,k-NN,"k=9, euclidean",full,precision_macro,0.5772919208694047,0.009646090946992817
+easy,classification,k-NN,"k=9, euclidean",full,recall_macro,0.5639078988184129,0.008367681147863033
+easy,classification,k-NN,"k=9, euclidean",full,auc_macro_ovr,0.8839984953508905,0.00415281323115114
+easy,classification,k-NN,"k=15, euclidean",full,accuracy,0.6005734125265128,0.010542792614653518
+easy,classification,k-NN,"k=15, euclidean",full,precision_macro,0.5775654793719407,0.011034812040918145
+easy,classification,k-NN,"k=15, euclidean",full,recall_macro,0.5644212528373472,0.009394078615822386
+easy,classification,k-NN,"k=15, euclidean",full,auc_macro_ovr,0.8962382662099323,0.0023183216357735093
+easy,classification,k-NN,"k=25, euclidean",full,accuracy,0.6039763447277815,0.012714885415317402
+easy,classification,k-NN,"k=25, euclidean",full,precision_macro,0.585204615670259,0.012827000168840256
+easy,classification,k-NN,"k=25, euclidean",full,recall_macro,0.5675277601302751,0.012271949737466342
+easy,classification,k-NN,"k=25, euclidean",full,auc_macro_ovr,0.9033799835099894,0.0026913485263762808
+easy,classification,k-NN,"k=41, euclidean",full,accuracy,0.5975277801843777,0.021013839274460017
+easy,classification,k-NN,"k=41, euclidean",full,precision_macro,0.5808157429042358,0.022420282244274226
+easy,classification,k-NN,"k=41, euclidean",full,recall_macro,0.5604093775469277,0.022083052730512254
+easy,classification,k-NN,"k=41, euclidean",full,auc_macro_ovr,0.9052213319217369,0.004160871862674144
+easy,classification,k-NN,"k=1, manhattan",full,accuracy,0.5622426943650266,0.01204161805518289
+easy,classification,k-NN,"k=1, manhattan",full,precision_macro,0.5356549637365307,0.013940014164010287
+easy,classification,k-NN,"k=1, manhattan",full,recall_macro,0.5329887884335747,0.01368159639975389
+easy,classification,k-NN,"k=1, manhattan",full,auc_macro_ovr,0.7352694581198123,0.007727559358241103
+easy,classification,k-NN,"k=3, manhattan",full,accuracy,0.5830159830318666,0.011824438351942919
+easy,classification,k-NN,"k=3, manhattan",full,precision_macro,0.5687002516928532,0.010811125466392008
+easy,classification,k-NN,"k=3, manhattan",full,recall_macro,0.5467269254587777,0.011862246134754353
+easy,classification,k-NN,"k=3, manhattan",full,auc_macro_ovr,0.8304454066036205,0.0041771812801286844
+easy,classification,k-NN,"k=5, manhattan",full,accuracy,0.6039773073677253,0.013764325281934683
+easy,classification,k-NN,"k=5, manhattan",full,precision_macro,0.5838238257218329,0.015435428438074788
+easy,classification,k-NN,"k=5, manhattan",full,recall_macro,0.5678542445788162,0.015567126986963074
+easy,classification,k-NN,"k=5, manhattan",full,auc_macro_ovr,0.8641654398999588,0.005097537913756535
+easy,classification,k-NN,"k=9, manhattan",full,accuracy,0.612217344846507,0.007726606511632338
+easy,classification,k-NN,"k=9, manhattan",full,precision_macro,0.5929519575153674,0.011797436625127639
+easy,classification,k-NN,"k=9, manhattan",full,recall_macro,0.5756197122733608,0.009095751895659811
+easy,classification,k-NN,"k=9, manhattan",full,auc_macro_ovr,0.8892887687444027,0.005689154152480944
+easy,classification,k-NN,"k=15, manhattan",full,accuracy,0.6199160577969023,0.012069078740025314
+easy,classification,k-NN,"k=15, manhattan",full,precision_macro,0.6002578684024498,0.015087150180741728
+easy,classification,k-NN,"k=15, manhattan",full,recall_macro,0.5827218420473196,0.013180963497708328
+easy,classification,k-NN,"k=15, manhattan",full,auc_macro_ovr,0.9024977817183555,0.0021502872588453396
+easy,classification,k-NN,"k=25, manhattan",full,accuracy,0.6183052402909739,0.01058065475897306
+easy,classification,k-NN,"k=25, manhattan",full,precision_macro,0.6021150448704706,0.011960627479980529
+easy,classification,k-NN,"k=25, manhattan",full,recall_macro,0.5815450219732486,0.010408689339316601
+easy,classification,k-NN,"k=25, manhattan",full,auc_macro_ovr,0.9102918121032346,0.0035576652742458506
+easy,classification,k-NN,"k=41, manhattan",full,accuracy,0.6131109955943179,0.013181526401708148
+easy,classification,k-NN,"k=41, manhattan",full,precision_macro,0.5980447617364304,0.0142400924785352
+easy,classification,k-NN,"k=41, manhattan",full,recall_macro,0.5745850610788723,0.012989795712315207
+easy,classification,k-NN,"k=41, manhattan",full,auc_macro_ovr,0.9132733502576812,0.0029689626949051385
+easy,classification,k-NN,"k=1, cosine",full,accuracy,0.5561514296807565,0.012481790174424622
+easy,classification,k-NN,"k=1, cosine",full,precision_macro,0.5278754492989277,0.017736026028592946
+easy,classification,k-NN,"k=1, cosine",full,recall_macro,0.525785312496417,0.016426428752859476
+easy,classification,k-NN,"k=1, cosine",full,auc_macro_ovr,0.7312310840652445,0.00912192204490976
+easy,classification,k-NN,"k=3, cosine",full,accuracy,0.5737062921355526,0.013217714891705803
+easy,classification,k-NN,"k=3, cosine",full,precision_macro,0.5526126248020102,0.016570677213170435
+easy,classification,k-NN,"k=3, cosine",full,recall_macro,0.5366791446938819,0.016289326190015083
+easy,classification,k-NN,"k=3, cosine",full,auc_macro_ovr,0.8301888508213423,0.003291245933866466
+easy,classification,k-NN,"k=5, cosine",full,accuracy,0.5901858857731442,0.0053704722458388955
+easy,classification,k-NN,"k=5, cosine",full,precision_macro,0.5627822705703742,0.007882170018033409
+easy,classification,k-NN,"k=5, cosine",full,recall_macro,0.550999468269325,0.004905833346936052
+easy,classification,k-NN,"k=5, cosine",full,auc_macro_ovr,0.8591381184247581,0.0049530080929616905
+easy,classification,k-NN,"k=9, cosine",full,accuracy,0.5960940884281053,0.0068761956407094645
+easy,classification,k-NN,"k=9, cosine",full,precision_macro,0.5666187676630335,0.00500717999002627
+easy,classification,k-NN,"k=9, cosine",full,recall_macro,0.556664102516365,0.0062069029101255585
+easy,classification,k-NN,"k=9, cosine",full,auc_macro_ovr,0.8830153174325801,0.004805019589776412
+easy,classification,k-NN,"k=15, cosine",full,accuracy,0.6007510195961404,0.008692096020752516
+easy,classification,k-NN,"k=15, cosine",full,precision_macro,0.5725446595779616,0.009520566298459012
+easy,classification,k-NN,"k=15, cosine",full,recall_macro,0.5626431396122917,0.008532774772077614
+easy,classification,k-NN,"k=15, cosine",full,auc_macro_ovr,0.895200793867296,0.001306519890020593
+easy,classification,k-NN,"k=25, cosine",full,accuracy,0.6020042163629539,0.017304494875269905
+easy,classification,k-NN,"k=25, cosine",full,precision_macro,0.5754309478137518,0.019342918581514486
+easy,classification,k-NN,"k=25, cosine",full,recall_macro,0.5635649573234086,0.017457050577755467
+easy,classification,k-NN,"k=25, cosine",full,auc_macro_ovr,0.9014694586253335,0.0015847393398755805
+easy,classification,k-NN,"k=41, cosine",full,accuracy,0.5973488895948249,0.012834487548976774
+easy,classification,k-NN,"k=41, cosine",full,precision_macro,0.5737937880894353,0.014492287076467682
+easy,classification,k-NN,"k=41, cosine",full,recall_macro,0.5598424459542499,0.012723233227778248
+easy,classification,k-NN,"k=41, cosine",full,auc_macro_ovr,0.9039380365787724,0.0028435037255788976
+easy,classification,Perceptron,default,full,accuracy,0.4723228180963474,0.02435245592519622
+easy,classification,Perceptron,default,full,precision_macro,0.4601838235795365,0.017878790035475628
+easy,classification,Perceptron,default,full,recall_macro,0.4388672880371572,0.0179089151804582
+easy,classification,Perceptron,default,full,train_accuracy,0.48056886491383144,0.03743191186579801
+easy,classification,Perceptron,default,full,auc_macro_ovr,0.8167312456270274,0.02319663524278776
+easy,classification,SVM,"linear, C=0.1",full,accuracy,0.6179464964719246,0.010753848773762457
+easy,classification,SVM,"linear, C=0.1",full,precision_macro,0.5925944339095313,0.012516273513536619
+easy,classification,SVM,"linear, C=0.1",full,recall_macro,0.5838719703857734,0.010514611399022196
+easy,classification,SVM,"linear, C=0.1",full,train_accuracy,0.626858142976343,0.004588994139184795
+easy,classification,SVM,"linear, C=0.1",full,auc_macro_ovr,0.8956606629279291,0.004171155571374203
+easy,classification,SVM,"linear, C=1",full,accuracy,0.6183054007309645,0.010434954000934398
+easy,classification,SVM,"linear, C=1",full,precision_macro,0.5915224810778914,0.01163750556366379
+easy,classification,SVM,"linear, C=1",full,recall_macro,0.5838639107045079,0.009342413916969203
+easy,classification,SVM,"linear, C=1",full,train_accuracy,0.6291419556721425,0.00598643786917966
+easy,classification,SVM,"linear, C=1",full,auc_macro_ovr,0.8971489499016126,0.003814905967741199
+easy,classification,SVM,"poly d=2, C=1",full,accuracy,0.6127519308952871,0.011663902982696461
+easy,classification,SVM,"poly d=2, C=1",full,precision_macro,0.594444011895797,0.01380343256480884
+easy,classification,SVM,"poly d=2, C=1",full,recall_macro,0.5792864630130042,0.009888844177415172
+easy,classification,SVM,"poly d=2, C=1",full,train_accuracy,0.6441429416557366,0.0029033146666511394
+easy,classification,SVM,"poly d=2, C=1",full,auc_macro_ovr,0.8827377373401722,0.004742929031507487
+easy,classification,SVM,"poly d=3, C=1",full,accuracy,0.6224237348504539,0.011397573992652498
+easy,classification,SVM,"poly d=3, C=1",full,precision_macro,0.609980856579974,0.010604876532046162
+easy,classification,SVM,"poly d=3, C=1",full,recall_macro,0.5889448208587122,0.011003019961004303
+easy,classification,SVM,"poly d=3, C=1",full,train_accuracy,0.6736075199820828,0.004075489869115354
+easy,classification,SVM,"poly d=3, C=1",full,auc_macro_ovr,0.8958514690735123,0.004163535295472227
+easy,classification,SVM,"rbf, C=0.1",full,accuracy,0.6079141838578117,0.013339778503184177
+easy,classification,SVM,"rbf, C=0.1",full,precision_macro,0.5842146758274762,0.018707187726361103
+easy,classification,SVM,"rbf, C=0.1",full,recall_macro,0.5688292081046524,0.015009013952796553
+easy,classification,SVM,"rbf, C=0.1",full,train_accuracy,0.6206337744143724,0.004468514055768915
+easy,classification,SVM,"rbf, C=0.1",full,auc_macro_ovr,0.8925355718539464,0.00415770897298593
+easy,classification,SVM,"rbf, C=1",full,accuracy,0.6415911796510751,0.01488772471042085
+easy,classification,SVM,"rbf, C=1",full,precision_macro,0.6145625219244797,0.014878890806261692
+easy,classification,SVM,"rbf, C=1",full,recall_macro,0.6065327047412415,0.01283593972474104
+easy,classification,SVM,"rbf, C=1",full,train_accuracy,0.6830109161968081,0.00653109343143417
+easy,classification,SVM,"rbf, C=1",full,auc_macro_ovr,0.9071647065917976,0.002889107248014905
+easy,classification,SVM,"rbf, C=10",full,accuracy,0.6433824921464625,0.013459376886058425
+easy,classification,SVM,"rbf, C=10",full,precision_macro,0.6155946004523732,0.015175879975131394
+easy,classification,SVM,"rbf, C=10",full,recall_macro,0.6093812351171672,0.013779728192951915
+easy,classification,SVM,"rbf, C=10",full,train_accuracy,0.7675534303356726,0.0027515604716152084
+easy,classification,SVM,"rbf, C=10",full,auc_macro_ovr,0.9082629508558039,0.0021650439362306097
+easy,classification,Decision Tree,"gini, depth=1",full,accuracy,0.29213523165930244,0.005748674922242816
+easy,classification,Decision Tree,"gini, depth=1",full,precision_macro,0.1282312516997865,0.0023191207642017904
+easy,classification,Decision Tree,"gini, depth=1",full,recall_macro,0.21838375988836206,0.00464100635202952
+easy,classification,Decision Tree,"gini, depth=1",full,train_accuracy,0.29227109165276416,0.001526494320774197
+easy,classification,Decision Tree,"gini, depth=1",full,auc_macro_ovr,0.6097100784957714,0.003886400429715339
+easy,classification,Decision Tree,"gini, depth=2",full,accuracy,0.3729146812217826,0.01099177689517814
+easy,classification,Decision Tree,"gini, depth=2",full,precision_macro,0.23469092158226937,0.024019961725662932
+easy,classification,Decision Tree,"gini, depth=2",full,recall_macro,0.3273596530765309,0.009318454072566682
+easy,classification,Decision Tree,"gini, depth=2",full,train_accuracy,0.37591782942052737,0.0029612464167529714
+easy,classification,Decision Tree,"gini, depth=2",full,auc_macro_ovr,0.7640258746521391,0.005427757218909427
+easy,classification,Decision Tree,"gini, depth=3",full,accuracy,0.43381593682514924,0.01488447745056746
+easy,classification,Decision Tree,"gini, depth=3",full,precision_macro,0.34357097694029426,0.04008413375867712
+easy,classification,Decision Tree,"gini, depth=3",full,recall_macro,0.3983778290554591,0.007135782738967781
+easy,classification,Decision Tree,"gini, depth=3",full,train_accuracy,0.4463108323556206,0.011967328708305266
+easy,classification,Decision Tree,"gini, depth=3",full,auc_macro_ovr,0.8174624780743788,0.004582920907264264
+easy,classification,Decision Tree,"gini, depth=4",full,accuracy,0.5006229884836175,0.01012678677440269
+easy,classification,Decision Tree,"gini, depth=4",full,precision_macro,0.4768513485088384,0.035090423785000956
+easy,classification,Decision Tree,"gini, depth=4",full,recall_macro,0.4672931114820068,0.004219551198181653
+easy,classification,Decision Tree,"gini, depth=4",full,train_accuracy,0.5225237350361827,0.0059122433915544175
+easy,classification,Decision Tree,"gini, depth=4",full,auc_macro_ovr,0.8454303168483641,0.0028468372688491405
+easy,classification,Decision Tree,"gini, depth=6",full,accuracy,0.5529232166292841,0.017733240446034002
+easy,classification,Decision Tree,"gini, depth=6",full,precision_macro,0.5379323301270597,0.006897742830208467
+easy,classification,Decision Tree,"gini, depth=6",full,recall_macro,0.5183720856783983,0.01767926780682112
+easy,classification,Decision Tree,"gini, depth=6",full,train_accuracy,0.5964086437326983,0.0032033629820869126
+easy,classification,Decision Tree,"gini, depth=6",full,auc_macro_ovr,0.8674958734844989,0.005820514600135778
+easy,classification,Decision Tree,"gini, depth=8",full,accuracy,0.5665368707142469,0.01420210680477253
+easy,classification,Decision Tree,"gini, depth=8",full,precision_macro,0.5449611942433779,0.02223003897490152
+easy,classification,Decision Tree,"gini, depth=8",full,recall_macro,0.5292383727509327,0.013140460724434672
+easy,classification,Decision Tree,"gini, depth=8",full,train_accuracy,0.673204023615084,0.004323444559870943
+easy,classification,Decision Tree,"gini, depth=8",full,auc_macro_ovr,0.8597088188984818,0.003666674940528394
+easy,classification,Decision Tree,"gini, depth=10",full,accuracy,0.5685091595190651,0.017748679461945437
+easy,classification,Decision Tree,"gini, depth=10",full,precision_macro,0.539215328116325,0.016081342210694613
+easy,classification,Decision Tree,"gini, depth=10",full,recall_macro,0.5343036701326124,0.018926907670465683
+easy,classification,Decision Tree,"gini, depth=10",full,train_accuracy,0.7656276595115437,0.006526851731767821
+easy,classification,Decision Tree,"gini, depth=10",full,auc_macro_ovr,0.8298401720391471,0.005605871191627187
+easy,classification,Decision Tree,"gini, depth=12",full,accuracy,0.551673870422246,0.01923236520291514
+easy,classification,Decision Tree,"gini, depth=12",full,precision_macro,0.5205057902561518,0.017335096595807283
+easy,classification,Decision Tree,"gini, depth=12",full,recall_macro,0.5170346520674309,0.019561301340880785
+easy,classification,Decision Tree,"gini, depth=12",full,train_accuracy,0.8561257451394317,0.01041234005507827
+easy,classification,Decision Tree,"gini, depth=12",full,auc_macro_ovr,0.7863930373293548,0.008336270386060884
+easy,classification,Decision Tree,"gini, depth=15",full,accuracy,0.551492894112815,0.015952212491351998
+easy,classification,Decision Tree,"gini, depth=15",full,precision_macro,0.5195621309990406,0.015953236674326802
+easy,classification,Decision Tree,"gini, depth=15",full,recall_macro,0.5170272807343569,0.015082989431130638
+easy,classification,Decision Tree,"gini, depth=15",full,train_accuracy,0.9523556486433676,0.00879321701957493
+easy,classification,Decision Tree,"gini, depth=15",full,auc_macro_ovr,0.743896754325222,0.007318899245404191
+easy,classification,Decision Tree,"gini, depth=20",full,accuracy,0.5418186835577888,0.018295971750016484
+easy,classification,Decision Tree,"gini, depth=20",full,precision_macro,0.5072032908394241,0.019187337061255572
+easy,classification,Decision Tree,"gini, depth=20",full,recall_macro,0.5069067573080576,0.018920770951778916
+easy,classification,Decision Tree,"gini, depth=20",full,train_accuracy,0.9963729738839161,0.002137832056432745
+easy,classification,Decision Tree,"gini, depth=20",full,auc_macro_ovr,0.7221548597151962,0.01065412876711335
+easy,classification,Decision Tree,"gini, depth=None",full,accuracy,0.539310685624256,0.018364218168503053
+easy,classification,Decision Tree,"gini, depth=None",full,precision_macro,0.5041657900380485,0.019149683248837458
+easy,classification,Decision Tree,"gini, depth=None",full,recall_macro,0.5041597567064938,0.01891308317164826
+easy,classification,Decision Tree,"gini, depth=None",full,train_accuracy,1.0,0.0
+easy,classification,Decision Tree,"gini, depth=None",full,auc_macro_ovr,0.719266777942982,0.010780356341266983
+easy,classification,Decision Tree,"entropy, depth=1",full,accuracy,0.3080781535282358,0.002614604992200574
+easy,classification,Decision Tree,"entropy, depth=1",full,precision_macro,0.07972602584619191,0.0005390813584053427
+easy,classification,Decision Tree,"entropy, depth=1",full,recall_macro,0.24549930147416604,0.0021569803406181996
+easy,classification,Decision Tree,"entropy, depth=1",full,train_accuracy,0.3087497898456422,0.0005097579391246983
+easy,classification,Decision Tree,"entropy, depth=1",full,auc_macro_ovr,0.7007979080343658,0.005115738637997313
+easy,classification,Decision Tree,"entropy, depth=2",full,accuracy,0.40569257130755376,0.010960354066214994
+easy,classification,Decision Tree,"entropy, depth=2",full,precision_macro,0.22241189463312527,0.01785231949587206
+easy,classification,Decision Tree,"entropy, depth=2",full,recall_macro,0.36541863767648247,0.009470033495879025
+easy,classification,Decision Tree,"entropy, depth=2",full,train_accuracy,0.4128161626320539,0.01007674055032501
+easy,classification,Decision Tree,"entropy, depth=2",full,auc_macro_ovr,0.7931760151861199,0.004865071388515199
+easy,classification,Decision Tree,"entropy, depth=3",full,accuracy,0.48270858000981887,0.018578327744807718
+easy,classification,Decision Tree,"entropy, depth=3",full,precision_macro,0.4398594911057464,0.027740147699203976
+easy,classification,Decision Tree,"entropy, depth=3",full,recall_macro,0.4496546109403388,0.020731507033135192
+easy,classification,Decision Tree,"entropy, depth=3",full,train_accuracy,0.49386597901453977,0.015904027402122073
+easy,classification,Decision Tree,"entropy, depth=3",full,auc_macro_ovr,0.8426435259825062,0.00391888866302645
+easy,classification,Decision Tree,"entropy, depth=4",full,accuracy,0.5167435174221786,0.012044510067237672
+easy,classification,Decision Tree,"entropy, depth=4",full,precision_macro,0.46858499480958804,0.03263222495648434
+easy,classification,Decision Tree,"entropy, depth=4",full,recall_macro,0.4775129419797328,0.015688483865900393
+easy,classification,Decision Tree,"entropy, depth=4",full,train_accuracy,0.5330913939121252,0.006508285982142092
+easy,classification,Decision Tree,"entropy, depth=4",full,auc_macro_ovr,0.8608437121711787,0.005528053995833101
+easy,classification,Decision Tree,"entropy, depth=6",full,accuracy,0.5552524844132549,0.020077212522185292
+easy,classification,Decision Tree,"entropy, depth=6",full,precision_macro,0.5372507671437197,0.027928790595557314
+easy,classification,Decision Tree,"entropy, depth=6",full,recall_macro,0.5162201789763984,0.020005995982083948
+easy,classification,Decision Tree,"entropy, depth=6",full,train_accuracy,0.6024088977725993,0.007320720775672038
+easy,classification,Decision Tree,"entropy, depth=6",full,auc_macro_ovr,0.8754354024395725,0.009820798201443978
+easy,classification,Decision Tree,"entropy, depth=8",full,accuracy,0.559552757482119,0.022607881439128705
+easy,classification,Decision Tree,"entropy, depth=8",full,precision_macro,0.5358596703936114,0.02705581395307764
+easy,classification,Decision Tree,"entropy, depth=8",full,recall_macro,0.5233924035157941,0.022052138599596136
+easy,classification,Decision Tree,"entropy, depth=8",full,train_accuracy,0.688070831617762,0.0099833809072651
+easy,classification,Decision Tree,"entropy, depth=8",full,auc_macro_ovr,0.8535038882462243,0.01168238020985099
+easy,classification,Decision Tree,"entropy, depth=10",full,accuracy,0.5634930032120086,0.0192909498349018
+easy,classification,Decision Tree,"entropy, depth=10",full,precision_macro,0.5342086900322746,0.01833618458084859
+easy,classification,Decision Tree,"entropy, depth=10",full,recall_macro,0.5286641292228372,0.016351193932223996
+easy,classification,Decision Tree,"entropy, depth=10",full,train_accuracy,0.8002422602292916,0.013310227073147692
+easy,classification,Decision Tree,"entropy, depth=10",full,auc_macro_ovr,0.8051221281141083,0.014685617296403478
+easy,classification,Decision Tree,"entropy, depth=12",full,accuracy,0.5559677258914848,0.01715173837598838
+easy,classification,Decision Tree,"entropy, depth=12",full,precision_macro,0.5247303461910154,0.016247199454629244
+easy,classification,Decision Tree,"entropy, depth=12",full,recall_macro,0.5225642667231126,0.015920719690078897
+easy,classification,Decision Tree,"entropy, depth=12",full,train_accuracy,0.8981734390756877,0.009818842508624692
+easy,classification,Decision Tree,"entropy, depth=12",full,auc_macro_ovr,0.768738819961918,0.012213065301109468
+easy,classification,Decision Tree,"entropy, depth=15",full,accuracy,0.5457594106076504,0.015488595266458063
+easy,classification,Decision Tree,"entropy, depth=15",full,precision_macro,0.5151156109955579,0.013569476824255786
+easy,classification,Decision Tree,"entropy, depth=15",full,recall_macro,0.513637025121873,0.01502760649412359
+easy,classification,Decision Tree,"entropy, depth=15",full,train_accuracy,0.9763121226056313,0.005308552063111262
+easy,classification,Decision Tree,"entropy, depth=15",full,auc_macro_ovr,0.7346990975974184,0.01109582062076686
+easy,classification,Decision Tree,"entropy, depth=20",full,accuracy,0.5484480639706331,0.016116361490997013
+easy,classification,Decision Tree,"entropy, depth=20",full,precision_macro,0.5152932367452268,0.015149496739905715
+easy,classification,Decision Tree,"entropy, depth=20",full,recall_macro,0.5150020091004169,0.015352030921826118
+easy,classification,Decision Tree,"entropy, depth=20",full,train_accuracy,0.9996417676485299,0.0002552990652837995
+easy,classification,Decision Tree,"entropy, depth=20",full,auc_macro_ovr,0.7255200420777896,0.008456571090785275
+easy,classification,Decision Tree,"entropy, depth=None",full,accuracy,0.5470156557342857,0.017508274277995492
+easy,classification,Decision Tree,"entropy, depth=None",full,precision_macro,0.5143502114442714,0.01604029189076522
+easy,classification,Decision Tree,"entropy, depth=None",full,recall_macro,0.5140689340418101,0.016479968079793208
+easy,classification,Decision Tree,"entropy, depth=None",full,train_accuracy,1.0,0.0
+easy,classification,Decision Tree,"entropy, depth=None",full,auc_macro_ovr,0.7247419471463508,0.009489935968624675
+easy,classification,Ensemble,single deep tree,full,accuracy,0.539310685624256,0.018364218168503053
+easy,classification,Ensemble,single deep tree,full,precision_macro,0.5041657900380485,0.019149683248837458
+easy,classification,Ensemble,single deep tree,full,recall_macro,0.5041597567064938,0.01891308317164826
+easy,classification,Ensemble,single deep tree,full,train_accuracy,1.0,0.0
+easy,classification,Ensemble,single deep tree,full,auc_macro_ovr,0.719266777942982,0.010780356341266983
+easy,classification,Ensemble,"bagging, 300 trees (all features per split)",full,accuracy,0.6643364362427522,0.016438525080319653
+easy,classification,Ensemble,"bagging, 300 trees (all features per split)",full,precision_macro,0.6370369969894805,0.016114078251079522
+easy,classification,Ensemble,"bagging, 300 trees (all features per split)",full,recall_macro,0.6312922494971341,0.01618722758303185
+easy,classification,Ensemble,"bagging, 300 trees (all features per split)",full,train_accuracy,1.0,0.0
+easy,classification,Ensemble,"bagging, 300 trees (all features per split)",full,auc_macro_ovr,0.9298922403376771,0.004179837570787974
+easy,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,accuracy,0.6736527051786819,0.014730146782648135
+easy,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,precision_macro,0.648779531293328,0.01450679434667805
+easy,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,recall_macro,0.6402595512444421,0.012374294109593606
+easy,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,train_accuracy,0.999955227221849,0.0001001149754869123
+easy,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,auc_macro_ovr,0.9287811707518007,0.0032412916809514344
+easy,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,accuracy,0.6793829798840341,0.017665129965343276
+easy,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,precision_macro,0.6523557081826238,0.01728008895036208
+easy,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,recall_macro,0.6451878368570677,0.01754740729462989
+easy,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,train_accuracy,1.0,0.0
+easy,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,auc_macro_ovr,0.9335297149137386,0.0029409824645031395
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,accuracy,0.6845786685406058,0.01659098223081193
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,precision_macro,0.6590856027147549,0.01748909956451967
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,recall_macro,0.6508501976717216,0.01632279140037412
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,train_accuracy,1.0,0.0
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,auc_macro_ovr,0.9357163876941431,0.0031160173027530787
+easy,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,accuracy,0.6845786685406058,0.01659098223081193
+easy,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,precision_macro,0.6590856027147549,0.01748909956451967
+easy,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,recall_macro,0.6508501976717216,0.01632279140037412
+easy,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,train_accuracy,1.0,0.0
+easy,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,auc_macro_ovr,0.9357163876941431,0.0031160173027530787
+easy,classification,Decision Tree,"gini, depth=10",pca,accuracy,0.5027754513979137,0.009886065037294884
+easy,classification,Decision Tree,"gini, depth=10",pca,precision_macro,0.47740030663217264,0.010833951495337963
+easy,classification,Decision Tree,"gini, depth=10",pca,recall_macro,0.47091054123141884,0.010358317617361794
+easy,classification,Decision Tree,"gini, depth=10",pca,train_accuracy,0.7455217146470244,0.008666135084666194
+easy,classification,Decision Tree,"gini, depth=10",pca,auc_macro_ovr,0.7902977683441186,0.008190043531208772
+easy,classification,Decision Tree,"gini, depth=10",selected,accuracy,0.5713744573117318,0.01577429379590835
+easy,classification,Decision Tree,"gini, depth=10",selected,precision_macro,0.5415929432719312,0.014677943555087334
+easy,classification,Decision Tree,"gini, depth=10",selected,recall_macro,0.5352309365019428,0.0164312098001317
+easy,classification,Decision Tree,"gini, depth=10",selected,train_accuracy,0.7604777574231733,0.008783422640443456
+easy,classification,Decision Tree,"gini, depth=10",selected,auc_macro_ovr,0.8277599321859845,0.008241300460298454
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,accuracy,0.586779263452091,0.0085832027855554
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,precision_macro,0.5593707828324043,0.010646908540930967
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,recall_macro,0.5519177205999075,0.008424858278212051
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,train_accuracy,1.0,0.0
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,auc_macro_ovr,0.901311786810648,0.003002047487019426
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,accuracy,0.6675616009344025,0.014626528669303945
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,precision_macro,0.6411034128047589,0.014844466271702871
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,recall_macro,0.6335426538347282,0.014630542449111847
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,train_accuracy,1.0,0.0
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,auc_macro_ovr,0.9335549160735017,0.0024741513612081363
+easy,classification,Perceptron,default,pca,accuracy,0.4008564286699846,0.01824298935167026
+easy,classification,Perceptron,default,pca,precision_macro,0.36008993315230875,0.03295543459964514
+easy,classification,Perceptron,default,pca,recall_macro,0.3668510814233568,0.01731826944855965
+easy,classification,Perceptron,default,pca,train_accuracy,0.39468257594053663,0.03581428196498756
+easy,classification,Perceptron,default,pca,auc_macro_ovr,0.7543661033513674,0.025930632620436274
+easy,classification,Perceptron,default,selected,accuracy,0.4658704029931685,0.025399212110860676
+easy,classification,Perceptron,default,selected,precision_macro,0.44798658599593144,0.042825020295508415
+easy,classification,Perceptron,default,selected,recall_macro,0.4304145645577685,0.02085844828500121
+easy,classification,Perceptron,default,selected,train_accuracy,0.46265685635547377,0.03600525567461355
+easy,classification,Perceptron,default,selected,auc_macro_ovr,0.8186320440106976,0.023777320918601116
+easy,classification,SVM,"rbf, C=10",pca,accuracy,0.6050490465051357,0.008659474359741121
+easy,classification,SVM,"rbf, C=10",pca,precision_macro,0.583040438062992,0.013973131102121313
+easy,classification,SVM,"rbf, C=10",pca,recall_macro,0.5710211612900318,0.011330619289262302
+easy,classification,SVM,"rbf, C=10",pca,train_accuracy,0.6871305832260882,0.004436896688503816
+easy,classification,SVM,"rbf, C=10",pca,auc_macro_ovr,0.8953069831569147,0.0022265720837244566
+easy,classification,SVM,"rbf, C=10",selected,accuracy,0.6489353202221773,0.012562850331439364
+easy,classification,SVM,"rbf, C=10",selected,precision_macro,0.6239202037306616,0.011424849708031202
+easy,classification,SVM,"rbf, C=10",selected,recall_macro,0.6147701787966564,0.011238824134115423
+easy,classification,SVM,"rbf, C=10",selected,train_accuracy,0.7268494310318261,0.002177350467094275
+easy,classification,SVM,"rbf, C=10",selected,auc_macro_ovr,0.9113196672427601,0.002145677483960693
+easy,classification,k-NN,"k=15, manhattan",pca,accuracy,0.5615256880468998,0.0042714553420733
+easy,classification,k-NN,"k=15, manhattan",pca,precision_macro,0.5438558397171003,0.007054413280742711
+easy,classification,k-NN,"k=15, manhattan",pca,recall_macro,0.5256862236593403,0.005055876899871848
+easy,classification,k-NN,"k=15, manhattan",pca,auc_macro_ovr,0.8775795792294163,0.0013150388386629014
+easy,classification,k-NN,"k=15, manhattan",selected,accuracy,0.6299456429311745,0.015501984712516246
+easy,classification,k-NN,"k=15, manhattan",selected,precision_macro,0.6111268487679536,0.015230506026453677
+easy,classification,k-NN,"k=15, manhattan",selected,recall_macro,0.5954135737638289,0.015688692929088876
+easy,classification,k-NN,"k=15, manhattan",selected,auc_macro_ovr,0.9056157853474694,0.004534200294753914
+easy,classification,k-NN,"k=15, manhattan",full (artist folds),accuracy,0.5754026414435767,0.024387961599604734
+easy,classification,k-NN,"k=15, manhattan",full (artist folds),precision_macro,0.5534887772232134,0.022255658324635164
+easy,classification,k-NN,"k=15, manhattan",full (artist folds),recall_macro,0.5384415370756148,0.026366527260746578
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),accuracy,0.625173503498135,0.03237696487379113
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),precision_macro,0.5951958316363433,0.028020710042092948
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),recall_macro,0.5871800328932136,0.027146280960041364
+easy,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),train_accuracy,1.0,0.0
+hard,classification,k-NN,"k=1, euclidean",full,accuracy,0.31463698478541796,0.007885426039629334
+hard,classification,k-NN,"k=1, euclidean",full,precision_macro,0.29712147969383723,0.01118589986603341
+hard,classification,k-NN,"k=1, euclidean",full,recall_macro,0.29561652436295194,0.009025828844749836
+hard,classification,k-NN,"k=1, euclidean",full,auc_macro_ovr,0.5786059399431991,0.005178384844103376
+hard,classification,k-NN,"k=3, euclidean",full,accuracy,0.34001520744236524,0.013715884360499926
+hard,classification,k-NN,"k=3, euclidean",full,precision_macro,0.33019957005498485,0.02554483028265982
+hard,classification,k-NN,"k=3, euclidean",full,recall_macro,0.31741745737011495,0.016104898367505126
+hard,classification,k-NN,"k=3, euclidean",full,auc_macro_ovr,0.6366394189726468,0.005183820281686462
+hard,classification,k-NN,"k=5, euclidean",full,accuracy,0.3597777428728501,0.005949341886342319
+hard,classification,k-NN,"k=5, euclidean",full,precision_macro,0.3247785997698757,0.015477668227733816
+hard,classification,k-NN,"k=5, euclidean",full,recall_macro,0.3293203530226811,0.00972699830467476
+hard,classification,k-NN,"k=5, euclidean",full,auc_macro_ovr,0.6611885163307242,0.007379746443523462
+hard,classification,k-NN,"k=9, euclidean",full,accuracy,0.37259804516538986,0.006329906528186904
+hard,classification,k-NN,"k=9, euclidean",full,precision_macro,0.33413640095306646,0.00579776107225004
+hard,classification,k-NN,"k=9, euclidean",full,recall_macro,0.3374217238422618,0.0072657271083780344
+hard,classification,k-NN,"k=9, euclidean",full,auc_macro_ovr,0.6837829923827685,0.005885615129291729
+hard,classification,k-NN,"k=15, euclidean",full,accuracy,0.38996058916344783,0.016747199440935768
+hard,classification,k-NN,"k=15, euclidean",full,precision_macro,0.353270931409324,0.019039550713881054
+hard,classification,k-NN,"k=15, euclidean",full,recall_macro,0.35229528227490114,0.015756221100829314
+hard,classification,k-NN,"k=15, euclidean",full,auc_macro_ovr,0.6987830069631461,0.00991069183462229
+hard,classification,k-NN,"k=25, euclidean",full,accuracy,0.3928999807229604,0.013540738348875626
+hard,classification,k-NN,"k=25, euclidean",full,precision_macro,0.35496739547792533,0.016735673597447192
+hard,classification,k-NN,"k=25, euclidean",full,recall_macro,0.35213451697758147,0.013116999073579745
+hard,classification,k-NN,"k=25, euclidean",full,auc_macro_ovr,0.7076951058057735,0.007965674979125115
+hard,classification,k-NN,"k=41, euclidean",full,accuracy,0.39370211976039354,0.02446881261936989
+hard,classification,k-NN,"k=41, euclidean",full,precision_macro,0.35293461218815003,0.03892499017999008
+hard,classification,k-NN,"k=41, euclidean",full,recall_macro,0.3491904468168602,0.02371159216328774
+hard,classification,k-NN,"k=41, euclidean",full,auc_macro_ovr,0.7145441835841987,0.009506592116702914
+hard,classification,k-NN,"k=1, manhattan",full,accuracy,0.3263877683613802,0.01150624893668415
+hard,classification,k-NN,"k=1, manhattan",full,precision_macro,0.30764167047678237,0.012052936873052355
+hard,classification,k-NN,"k=1, manhattan",full,recall_macro,0.30619586023487855,0.011359212142054246
+hard,classification,k-NN,"k=1, manhattan",full,auc_macro_ovr,0.5850249362750439,0.006835140041802297
+hard,classification,k-NN,"k=3, manhattan",full,accuracy,0.34081770346201357,0.01352282253134364
+hard,classification,k-NN,"k=3, manhattan",full,precision_macro,0.32506062772795397,0.021589946430307844
+hard,classification,k-NN,"k=3, manhattan",full,recall_macro,0.31625867676311026,0.015123863371950166
+hard,classification,k-NN,"k=3, manhattan",full,auc_macro_ovr,0.6408862962405412,0.0057611429432243766
+hard,classification,k-NN,"k=5, manhattan",full,accuracy,0.3707313851623912,0.011125334984957606
+hard,classification,k-NN,"k=5, manhattan",full,precision_macro,0.34185607012433433,0.02543653806425654
+hard,classification,k-NN,"k=5, manhattan",full,recall_macro,0.34037021240853604,0.014871892547398943
+hard,classification,k-NN,"k=5, manhattan",full,auc_macro_ovr,0.6673354378820858,0.006739363831165974
+hard,classification,k-NN,"k=9, manhattan",full,accuracy,0.3776750462291969,0.012801222856418621
+hard,classification,k-NN,"k=9, manhattan",full,precision_macro,0.3416066495038976,0.019888795214492393
+hard,classification,k-NN,"k=9, manhattan",full,recall_macro,0.3428965493630568,0.01456101053070709
+hard,classification,k-NN,"k=9, manhattan",full,auc_macro_ovr,0.6900385872944476,0.006234947775580204
+hard,classification,k-NN,"k=15, manhattan",full,accuracy,0.39263188707938573,0.02171623216961332
+hard,classification,k-NN,"k=15, manhattan",full,precision_macro,0.3570385720381116,0.01821684797028683
+hard,classification,k-NN,"k=15, manhattan",full,recall_macro,0.3540237685765654,0.02140882353966152
+hard,classification,k-NN,"k=15, manhattan",full,auc_macro_ovr,0.7027434152261579,0.011900315685290201
+hard,classification,k-NN,"k=25, manhattan",full,accuracy,0.39263509991932205,0.018233480539807858
+hard,classification,k-NN,"k=25, manhattan",full,precision_macro,0.3376545229451731,0.03272245581282143
+hard,classification,k-NN,"k=25, manhattan",full,recall_macro,0.3484976010169626,0.01916499267997027
+hard,classification,k-NN,"k=25, manhattan",full,auc_macro_ovr,0.70905302570688,0.008385809015820282
+hard,classification,k-NN,"k=41, manhattan",full,accuracy,0.3982418625904058,0.014027941280832845
+hard,classification,k-NN,"k=41, manhattan",full,precision_macro,0.34629264708974233,0.0343157000033944
+hard,classification,k-NN,"k=41, manhattan",full,recall_macro,0.35148103290233274,0.014838530728429663
+hard,classification,k-NN,"k=41, manhattan",full,auc_macro_ovr,0.7183002184108834,0.009576218121059778
+hard,classification,k-NN,"k=1, cosine",full,accuracy,0.31864518109707773,0.007808077699947104
+hard,classification,k-NN,"k=1, cosine",full,precision_macro,0.2994383573918089,0.010915279123699098
+hard,classification,k-NN,"k=1, cosine",full,recall_macro,0.2987493434778933,0.00854469703608865
+hard,classification,k-NN,"k=1, cosine",full,auc_macro_ovr,0.5805791693640289,0.00502068799362257
+hard,classification,k-NN,"k=3, cosine",full,accuracy,0.33681022111478404,0.015483430424378908
+hard,classification,k-NN,"k=3, cosine",full,precision_macro,0.3176169382166848,0.022668398932001385
+hard,classification,k-NN,"k=3, cosine",full,recall_macro,0.3122998352207428,0.016508767242478954
+hard,classification,k-NN,"k=3, cosine",full,auc_macro_ovr,0.6339599389891262,0.01335277524005448
+hard,classification,k-NN,"k=5, cosine",full,accuracy,0.3592490522122188,0.01960394543764928
+hard,classification,k-NN,"k=5, cosine",full,precision_macro,0.32214725152511786,0.029841677124398832
+hard,classification,k-NN,"k=5, cosine",full,recall_macro,0.32885218039824493,0.020644111641259295
+hard,classification,k-NN,"k=5, cosine",full,auc_macro_ovr,0.6654925492046078,0.01286604201147345
+hard,classification,k-NN,"k=9, cosine",full,accuracy,0.3771442136752747,0.01852419533824063
+hard,classification,k-NN,"k=9, cosine",full,precision_macro,0.33504280968139677,0.0183082488961135
+hard,classification,k-NN,"k=9, cosine",full,recall_macro,0.34137099217527106,0.017836782271303114
+hard,classification,k-NN,"k=9, cosine",full,auc_macro_ovr,0.6815040228988919,0.009418757208297377
+hard,classification,k-NN,"k=15, cosine",full,accuracy,0.385155251565367,0.017887685268892124
+hard,classification,k-NN,"k=15, cosine",full,precision_macro,0.3405307383841523,0.02252002613726698
+hard,classification,k-NN,"k=15, cosine",full,recall_macro,0.34603709252010145,0.01806062625860859
+hard,classification,k-NN,"k=15, cosine",full,auc_macro_ovr,0.6996155328010826,0.013731935089964589
+hard,classification,k-NN,"k=25, cosine",full,accuracy,0.39743793864189686,0.013902278074145976
+hard,classification,k-NN,"k=25, cosine",full,precision_macro,0.33709484052362837,0.013621284483194263
+hard,classification,k-NN,"k=25, cosine",full,recall_macro,0.3539374763298368,0.012721074869533442
+hard,classification,k-NN,"k=25, cosine",full,auc_macro_ovr,0.7123243975412965,0.012884647622299641
+hard,classification,k-NN,"k=41, cosine",full,accuracy,0.3963734176763314,0.021698139255003582
+hard,classification,k-NN,"k=41, cosine",full,precision_macro,0.34252574030021743,0.02781282174959348
+hard,classification,k-NN,"k=41, cosine",full,recall_macro,0.35121933655988224,0.02128803970662769
+hard,classification,k-NN,"k=41, cosine",full,auc_macro_ovr,0.7169560360048602,0.014966966339360678
+hard,classification,Perceptron,default,full,accuracy,0.29832896625090133,0.044042189797494954
+hard,classification,Perceptron,default,full,precision_macro,0.2807361871880362,0.0257584841017852
+hard,classification,Perceptron,default,full,recall_macro,0.2750160140834907,0.036509142348179154
+hard,classification,Perceptron,default,full,train_accuracy,0.30308807959861894,0.04431906078774024
+hard,classification,Perceptron,default,full,auc_macro_ovr,0.6187254191137971,0.01851340098683067
+hard,classification,SVM,"linear, C=0.1",full,accuracy,0.4193412964166125,0.021265776269470956
+hard,classification,SVM,"linear, C=0.1",full,precision_macro,0.3542853935488219,0.041537136327344605
+hard,classification,SVM,"linear, C=0.1",full,recall_macro,0.37019629060315606,0.020602310868583155
+hard,classification,SVM,"linear, C=0.1",full,train_accuracy,0.42861968434261827,0.007015231892727498
+hard,classification,SVM,"linear, C=0.1",full,auc_macro_ovr,0.7230876616082622,0.014906559810716813
+hard,classification,SVM,"linear, C=1",full,accuracy,0.419875341810471,0.021627877026618846
+hard,classification,SVM,"linear, C=1",full,precision_macro,0.35593633451001516,0.04143794262481417
+hard,classification,SVM,"linear, C=1",full,recall_macro,0.3711134268237521,0.020668199338252976
+hard,classification,SVM,"linear, C=1",full,train_accuracy,0.4294877087089965,0.007321007778261037
+hard,classification,SVM,"linear, C=1",full,auc_macro_ovr,0.7232351115509783,0.016042761729251245
+hard,classification,SVM,"poly d=2, C=1",full,accuracy,0.3597788138194955,0.011785789755832204
+hard,classification,SVM,"poly d=2, C=1",full,precision_macro,0.3407927721642195,0.03687098206947981
+hard,classification,SVM,"poly d=2, C=1",full,recall_macro,0.31286643728400343,0.009743035240806863
+hard,classification,SVM,"poly d=2, C=1",full,train_accuracy,0.40531555708111655,0.004409722045018718
+hard,classification,SVM,"poly d=2, C=1",full,auc_macro_ovr,0.6663836359562216,0.014865588730280294
+hard,classification,SVM,"poly d=3, C=1",full,accuracy,0.39610318213946577,0.0120779282210272
+hard,classification,SVM,"poly d=3, C=1",full,precision_macro,0.39548780634730896,0.01635461592917816
+hard,classification,SVM,"poly d=3, C=1",full,recall_macro,0.3480653570063529,0.011863570969511598
+hard,classification,SVM,"poly d=3, C=1",full,train_accuracy,0.5046081698246522,0.008447270936952488
+hard,classification,SVM,"poly d=3, C=1",full,auc_macro_ovr,0.697358901800167,0.014842189757207492
+hard,classification,SVM,"rbf, C=0.1",full,accuracy,0.4094575298258641,0.017028536780915166
+hard,classification,SVM,"rbf, C=0.1",full,precision_macro,0.32867733616353056,0.029715197109323455
+hard,classification,SVM,"rbf, C=0.1",full,recall_macro,0.3572543914787186,0.015253160037813933
+hard,classification,SVM,"rbf, C=0.1",full,train_accuracy,0.4348295891461292,0.007878888552873994
+hard,classification,SVM,"rbf, C=0.1",full,auc_macro_ovr,0.7178908805580099,0.008130529353515383
+hard,classification,SVM,"rbf, C=1",full,accuracy,0.42549102903693337,0.029034665846531384
+hard,classification,SVM,"rbf, C=1",full,precision_macro,0.37103317646728956,0.06633383792116085
+hard,classification,SVM,"rbf, C=1",full,recall_macro,0.37793653321287507,0.029116718613995094
+hard,classification,SVM,"rbf, C=1",full,train_accuracy,0.5069451310706986,0.006817393964881789
+hard,classification,SVM,"rbf, C=1",full,auc_macro_ovr,0.7253859604411919,0.01905964624582137
+hard,classification,SVM,"rbf, C=10",full,accuracy,0.40999764391738003,0.025806485068857212
+hard,classification,SVM,"rbf, C=10",full,precision_macro,0.3733174955910829,0.026491022953098565
+hard,classification,SVM,"rbf, C=10",full,recall_macro,0.3728473587363508,0.025973674766496292
+hard,classification,SVM,"rbf, C=10",full,train_accuracy,0.64483184033915,0.0038404261396234422
+hard,classification,SVM,"rbf, C=10",full,auc_macro_ovr,0.716107910730462,0.016452465149843516
+hard,classification,Decision Tree,"gini, depth=1",full,accuracy,0.31543840985842087,0.005560682126972619
+hard,classification,Decision Tree,"gini, depth=1",full,precision_macro,0.12225347361514231,0.0023735264967606503
+hard,classification,Decision Tree,"gini, depth=1",full,recall_macro,0.2676312100062891,0.005322689479763629
+hard,classification,Decision Tree,"gini, depth=1",full,train_accuracy,0.3173743956884082,0.0019831750146360213
+hard,classification,Decision Tree,"gini, depth=1",full,auc_macro_ovr,0.5999536894932078,0.008198891759915682
+hard,classification,Decision Tree,"gini, depth=2",full,accuracy,0.3253211055025239,0.01568691499750199
+hard,classification,Decision Tree,"gini, depth=2",full,precision_macro,0.16613260556832976,0.008899988676892767
+hard,classification,Decision Tree,"gini, depth=2",full,recall_macro,0.278333735255806,0.01293316807430084
+hard,classification,Decision Tree,"gini, depth=2",full,train_accuracy,0.3382746500063524,0.0025919424789668448
+hard,classification,Decision Tree,"gini, depth=2",full,auc_macro_ovr,0.6415001845864127,0.0037415665033612142
+hard,classification,Decision Tree,"gini, depth=3",full,accuracy,0.3442904264509542,0.026964295085458775
+hard,classification,Decision Tree,"gini, depth=3",full,precision_macro,0.2278588725654886,0.026890871786734893
+hard,classification,Decision Tree,"gini, depth=3",full,recall_macro,0.2986560019103462,0.01791467144763889
+hard,classification,Decision Tree,"gini, depth=3",full,train_accuracy,0.36919012773848714,0.005914459083207226
+hard,classification,Decision Tree,"gini, depth=3",full,auc_macro_ovr,0.6590092644554049,0.010800845465579235
+hard,classification,Decision Tree,"gini, depth=4",full,accuracy,0.3619199931459415,0.02260364908230852
+hard,classification,Decision Tree,"gini, depth=4",full,precision_macro,0.2867614873792362,0.026508171757694047
+hard,classification,Decision Tree,"gini, depth=4",full,recall_macro,0.31861961337466904,0.01923626363850901
+hard,classification,Decision Tree,"gini, depth=4",full,train_accuracy,0.3972352675019113,0.008302914192547075
+hard,classification,Decision Tree,"gini, depth=4",full,auc_macro_ovr,0.6716996689494503,0.012602316853290968
+hard,classification,Decision Tree,"gini, depth=6",full,accuracy,0.36912746406974006,0.014013256806011969
+hard,classification,Decision Tree,"gini, depth=6",full,precision_macro,0.32679937828444966,0.0078847624043509
+hard,classification,Decision Tree,"gini, depth=6",full,recall_macro,0.3332476426309204,0.011764336021964805
+hard,classification,Decision Tree,"gini, depth=6",full,train_accuracy,0.46507730953458254,0.0020692592848518604
+hard,classification,Decision Tree,"gini, depth=6",full,auc_macro_ovr,0.6732942869659431,0.008787369974735509
+hard,classification,Decision Tree,"gini, depth=8",full,accuracy,0.3565781112784961,0.016759393513055845
+hard,classification,Decision Tree,"gini, depth=8",full,precision_macro,0.3234425668543106,0.019458654216126164
+hard,classification,Decision Tree,"gini, depth=8",full,recall_macro,0.32636992832829603,0.018218702944075474
+hard,classification,Decision Tree,"gini, depth=8",full,train_accuracy,0.5544204515313684,0.004587849174984886
+hard,classification,Decision Tree,"gini, depth=8",full,auc_macro_ovr,0.6569353649463247,0.012483963669841438
+hard,classification,Decision Tree,"gini, depth=10",full,accuracy,0.34963730606941157,0.028598909419986975
+hard,classification,Decision Tree,"gini, depth=10",full,precision_macro,0.3241554998573518,0.0305452566984436
+hard,classification,Decision Tree,"gini, depth=10",full,recall_macro,0.32139043681247015,0.030333214203979428
+hard,classification,Decision Tree,"gini, depth=10",full,train_accuracy,0.6768826103140302,0.00591222804990517
+hard,classification,Decision Tree,"gini, depth=10",full,auc_macro_ovr,0.6283215342318045,0.014145798991977796
+hard,classification,Decision Tree,"gini, depth=12",full,accuracy,0.3309325089424045,0.020559301312833296
+hard,classification,Decision Tree,"gini, depth=12",full,precision_macro,0.30307806971942525,0.02371582807175434
+hard,classification,Decision Tree,"gini, depth=12",full,recall_macro,0.3046614301505348,0.021670350663546434
+hard,classification,Decision Tree,"gini, depth=12",full,train_accuracy,0.7984772128001498,0.005028767994301535
+hard,classification,Decision Tree,"gini, depth=12",full,auc_macro_ovr,0.6050673109980484,0.013028417656717056
+hard,classification,Decision Tree,"gini, depth=15",full,accuracy,0.32478955898417144,0.011106752269056906
+hard,classification,Decision Tree,"gini, depth=15",full,precision_macro,0.30480052628384485,0.013353081877207282
+hard,classification,Decision Tree,"gini, depth=15",full,recall_macro,0.3027592212519015,0.012540736786654972
+hard,classification,Decision Tree,"gini, depth=15",full,train_accuracy,0.927951325194862,0.004719559938625162
+hard,classification,Decision Tree,"gini, depth=15",full,auc_macro_ovr,0.5865994661064955,0.00656051007795997
+hard,classification,Decision Tree,"gini, depth=20",full,accuracy,0.3178419711129991,0.012237991907486201
+hard,classification,Decision Tree,"gini, depth=20",full,precision_macro,0.2997758083400318,0.01586711551208506
+hard,classification,Decision Tree,"gini, depth=20",full,recall_macro,0.2981698061500918,0.015019521661997728
+hard,classification,Decision Tree,"gini, depth=20",full,train_accuracy,0.9933892713935777,0.0029997125802990253
+hard,classification,Decision Tree,"gini, depth=20",full,auc_macro_ovr,0.5787977925076919,0.010008454180339082
+hard,classification,Decision Tree,"gini, depth=None",full,accuracy,0.31810792286328293,0.015753041680305613
+hard,classification,Decision Tree,"gini, depth=None",full,precision_macro,0.299540243924283,0.018148679966944015
+hard,classification,Decision Tree,"gini, depth=None",full,recall_macro,0.2971774846321376,0.017210464263862142
+hard,classification,Decision Tree,"gini, depth=None",full,train_accuracy,1.0,0.0
+hard,classification,Decision Tree,"gini, depth=None",full,auc_macro_ovr,0.5796605336768804,0.010236945856716589
+hard,classification,Decision Tree,"entropy, depth=1",full,accuracy,0.32398741994673824,0.008053667870937004
+hard,classification,Decision Tree,"entropy, depth=1",full,precision_macro,0.10986503798727747,0.00247776439884335
+hard,classification,Decision Tree,"entropy, depth=1",full,recall_macro,0.2779520381813234,0.007078001192412482
+hard,classification,Decision Tree,"entropy, depth=1",full,train_accuracy,0.3272570884718857,0.0018658720257647404
+hard,classification,Decision Tree,"entropy, depth=1",full,auc_macro_ovr,0.6104459711368062,0.010393632331004892
+hard,classification,Decision Tree,"entropy, depth=2",full,accuracy,0.3298619192791815,0.006241573512061492
+hard,classification,Decision Tree,"entropy, depth=2",full,precision_macro,0.14045852495041966,0.01657542733880251
+hard,classification,Decision Tree,"entropy, depth=2",full,recall_macro,0.2852156754925901,0.0037615954913910185
+hard,classification,Decision Tree,"entropy, depth=2",full,train_accuracy,0.33693942507650715,0.003930551664773651
+hard,classification,Decision Tree,"entropy, depth=2",full,auc_macro_ovr,0.6458605943211077,0.012594128313712089
+hard,classification,Decision Tree,"entropy, depth=3",full,accuracy,0.3504315914981116,0.010883544718651727
+hard,classification,Decision Tree,"entropy, depth=3",full,precision_macro,0.21224206495939538,0.030779412133263205
+hard,classification,Decision Tree,"entropy, depth=3",full,recall_macro,0.3028195163270613,0.01034242034521827
+hard,classification,Decision Tree,"entropy, depth=3",full,train_accuracy,0.3644496947515997,0.007326747447387288
+hard,classification,Decision Tree,"entropy, depth=3",full,auc_macro_ovr,0.6665812088035876,0.014868692738634394
+hard,classification,Decision Tree,"entropy, depth=4",full,accuracy,0.36325153680843625,0.01449772513720457
+hard,classification,Decision Tree,"entropy, depth=4",full,precision_macro,0.2837833012715156,0.02038277953829301
+hard,classification,Decision Tree,"entropy, depth=4",full,recall_macro,0.31856195026038586,0.016592239192596413
+hard,classification,Decision Tree,"entropy, depth=4",full,train_accuracy,0.3896239170312782,0.007141030923120087
+hard,classification,Decision Tree,"entropy, depth=4",full,auc_macro_ovr,0.6734010918645235,0.01265777384853684
+hard,classification,Decision Tree,"entropy, depth=6",full,accuracy,0.37607433797648204,0.022720422489404483
+hard,classification,Decision Tree,"entropy, depth=6",full,precision_macro,0.33572889009470963,0.039670873351769505
+hard,classification,Decision Tree,"entropy, depth=6",full,recall_macro,0.3360759195851247,0.020771541833822488
+hard,classification,Decision Tree,"entropy, depth=6",full,train_accuracy,0.4463803268019017,0.006938634933035041
+hard,classification,Decision Tree,"entropy, depth=6",full,auc_macro_ovr,0.6876837272308476,0.016399256196525217
+hard,classification,Decision Tree,"entropy, depth=8",full,accuracy,0.36325582059501793,0.01690669270919603
+hard,classification,Decision Tree,"entropy, depth=8",full,precision_macro,0.335944752793392,0.017973370974109244
+hard,classification,Decision Tree,"entropy, depth=8",full,recall_macro,0.33229585363780545,0.013601382739413977
+hard,classification,Decision Tree,"entropy, depth=8",full,train_accuracy,0.5436697343815127,0.00859115212930016
+hard,classification,Decision Tree,"entropy, depth=8",full,auc_macro_ovr,0.6601764353300912,0.01530316518719162
+hard,classification,Decision Tree,"entropy, depth=10",full,accuracy,0.33975068362094196,0.018735247324662387
+hard,classification,Decision Tree,"entropy, depth=10",full,precision_macro,0.3146088612950113,0.016960557397248773
+hard,classification,Decision Tree,"entropy, depth=10",full,recall_macro,0.31360172644000395,0.01887431507046654
+hard,classification,Decision Tree,"entropy, depth=10",full,train_accuracy,0.690104424151512,0.009057394733625244
+hard,classification,Decision Tree,"entropy, depth=10",full,auc_macro_ovr,0.6358627887476678,0.013352934051970671
+hard,classification,Decision Tree,"entropy, depth=12",full,accuracy,0.3250605084854673,0.022589490747969714
+hard,classification,Decision Tree,"entropy, depth=12",full,precision_macro,0.30669527417316955,0.024631614634943063
+hard,classification,Decision Tree,"entropy, depth=12",full,recall_macro,0.30615919807678094,0.02192359355309514
+hard,classification,Decision Tree,"entropy, depth=12",full,train_accuracy,0.8321331725550595,0.020449258615930062
+hard,classification,Decision Tree,"entropy, depth=12",full,auc_macro_ovr,0.6053947982517699,0.016407448053655852
+hard,classification,Decision Tree,"entropy, depth=15",full,accuracy,0.3199785096706482,0.017748703741706236
+hard,classification,Decision Tree,"entropy, depth=15",full,precision_macro,0.3047051997597501,0.015923520570516953
+hard,classification,Decision Tree,"entropy, depth=15",full,recall_macro,0.302786086033628,0.016410104704496758
+hard,classification,Decision Tree,"entropy, depth=15",full,train_accuracy,0.9618740178891834,0.01664867592049808
+hard,classification,Decision Tree,"entropy, depth=15",full,auc_macro_ovr,0.5878300004435966,0.010864889879171533
+hard,classification,Decision Tree,"entropy, depth=20",full,accuracy,0.3274587150068184,0.019271689083671405
+hard,classification,Decision Tree,"entropy, depth=20",full,precision_macro,0.31061848547754833,0.019539757495865263
+hard,classification,Decision Tree,"entropy, depth=20",full,recall_macro,0.3094031881678296,0.021026588944229877
+hard,classification,Decision Tree,"entropy, depth=20",full,train_accuracy,0.998864774624374,0.00157672373330452
+hard,classification,Decision Tree,"entropy, depth=20",full,auc_macro_ovr,0.5868101564878722,0.012478451890384686
+hard,classification,Decision Tree,"entropy, depth=None",full,accuracy,0.32345337455287976,0.022493947494448958
+hard,classification,Decision Tree,"entropy, depth=None",full,precision_macro,0.307176338809363,0.021608262701102963
+hard,classification,Decision Tree,"entropy, depth=None",full,recall_macro,0.3055162965801955,0.02253353862360902
+hard,classification,Decision Tree,"entropy, depth=None",full,train_accuracy,1.0,0.0
+hard,classification,Decision Tree,"entropy, depth=None",full,auc_macro_ovr,0.5845502746350124,0.013490570652727327
+hard,classification,Ensemble,single deep tree,full,accuracy,0.31810792286328293,0.015753041680305613
+hard,classification,Ensemble,single deep tree,full,precision_macro,0.299540243924283,0.018148679966944015
+hard,classification,Ensemble,single deep tree,full,recall_macro,0.2971774846321376,0.017210464263862142
+hard,classification,Ensemble,single deep tree,full,train_accuracy,1.0,0.0
+hard,classification,Ensemble,single deep tree,full,auc_macro_ovr,0.5796605336768804,0.010236945856716589
+hard,classification,Ensemble,"bagging, 300 trees (all features per split)",full,accuracy,0.42975982236564975,0.018579899978063998
+hard,classification,Ensemble,"bagging, 300 trees (all features per split)",full,precision_macro,0.3852139230917467,0.026922706195248038
+hard,classification,Ensemble,"bagging, 300 trees (all features per split)",full,recall_macro,0.39120785388652723,0.020155160480500332
+hard,classification,Ensemble,"bagging, 300 trees (all features per split)",full,train_accuracy,1.0,0.0
+hard,classification,Ensemble,"bagging, 300 trees (all features per split)",full,auc_macro_ovr,0.748367265358105,0.015594479893227854
+hard,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,accuracy,0.42441686955155894,0.013379815909540054
+hard,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,precision_macro,0.38021735671177587,0.019098861050047416
+hard,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,recall_macro,0.38516815070377775,0.013489578808329166
+hard,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,train_accuracy,0.9999332220367279,0.00014932006527545438
+hard,classification,Ensemble,"RF, 50 trees, m=sqrt(d)",full,auc_macro_ovr,0.7403138124210534,0.01565135373879265
+hard,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,accuracy,0.43162683935086354,0.008648914798201733
+hard,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,precision_macro,0.3845259907211537,0.019233915809788817
+hard,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,recall_macro,0.3902270892097676,0.012661204852529638
+hard,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,train_accuracy,1.0,0.0
+hard,classification,Ensemble,"RF, 100 trees, m=sqrt(d)",full,auc_macro_ovr,0.7502035017429087,0.014195486044087742
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,accuracy,0.43723681486188354,0.012822356323916753
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,precision_macro,0.39057224063015494,0.016572947806255213
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,recall_macro,0.3947521567638523,0.014034406990520202
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,train_accuracy,1.0,0.0
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full,auc_macro_ovr,0.7599334920195304,0.015236465115756131
+hard,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,accuracy,0.43723681486188354,0.012822356323916753
+hard,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,precision_macro,0.39057224063015494,0.016572947806255213
+hard,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,recall_macro,0.3947521567638523,0.014034406990520202
+hard,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,train_accuracy,1.0,0.0
+hard,classification,Ensemble,"RF, 300 trees, m=log2(d)",full,auc_macro_ovr,0.7599334920195304,0.015236465115756131
+hard,classification,Decision Tree,"entropy, depth=6",pca,accuracy,0.3477624354754646,0.01504010469988088
+hard,classification,Decision Tree,"entropy, depth=6",pca,precision_macro,0.30652804801570516,0.024211865792668666
+hard,classification,Decision Tree,"entropy, depth=6",pca,recall_macro,0.3147192101713373,0.01637042998707293
+hard,classification,Decision Tree,"entropy, depth=6",pca,train_accuracy,0.43215838145908514,0.009380329001005001
+hard,classification,Decision Tree,"entropy, depth=6",pca,auc_macro_ovr,0.6659580762546472,0.011614366256317194
+hard,classification,Decision Tree,"entropy, depth=6",selected,accuracy,0.36165118553793646,0.016178431843956533
+hard,classification,Decision Tree,"entropy, depth=6",selected,precision_macro,0.3202175129711744,0.03558560603744286
+hard,classification,Decision Tree,"entropy, depth=6",selected,recall_macro,0.3234716347491646,0.014954132603043365
+hard,classification,Decision Tree,"entropy, depth=6",selected,train_accuracy,0.4394369342763083,0.010444570336511715
+hard,classification,Decision Tree,"entropy, depth=6",selected,auc_macro_ovr,0.683461503874215,0.015771666879097104
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,accuracy,0.38649214996108894,0.01986505866073403
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,precision_macro,0.33919983683714433,0.021754646980545318
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,recall_macro,0.3489585492560288,0.01954104272878842
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,train_accuracy,1.0,0.0
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",pca,auc_macro_ovr,0.7056866380029552,0.01335996635831446
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,accuracy,0.4185434411657611,0.01848553564874942
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,precision_macro,0.37224067514987363,0.023859942706069732
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,recall_macro,0.37872141616384075,0.018982674757766584
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,train_accuracy,1.0,0.0
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",selected,auc_macro_ovr,0.7403475378480296,0.012542824894212358
+hard,classification,Perceptron,default,pca,accuracy,0.285783540264024,0.029278885616862625
+hard,classification,Perceptron,default,pca,precision_macro,0.23496269905208395,0.016523944347926225
+hard,classification,Perceptron,default,pca,recall_macro,0.2619186369061393,0.023742118101522353
+hard,classification,Perceptron,default,pca,train_accuracy,0.2852590097871174,0.03797495565927472
+hard,classification,Perceptron,default,pca,auc_macro_ovr,0.6045363360947064,0.029093096684107856
+hard,classification,Perceptron,default,selected,accuracy,0.2697628924127,0.02058533874849346
+hard,classification,Perceptron,default,selected,precision_macro,0.2684893687317627,0.04898096936724078
+hard,classification,Perceptron,default,selected,recall_macro,0.24852207364658224,0.02673693134905566
+hard,classification,Perceptron,default,selected,train_accuracy,0.2707675007968332,0.024890815923610646
+hard,classification,Perceptron,default,selected,auc_macro_ovr,0.6060772740205135,0.04138383085267032
+hard,classification,SVM,"rbf, C=1",pca,accuracy,0.40358660031557225,0.022627247251017567
+hard,classification,SVM,"rbf, C=1",pca,precision_macro,0.36907159271807694,0.028999221845928867
+hard,classification,SVM,"rbf, C=1",pca,recall_macro,0.35702323303940353,0.021559403067089374
+hard,classification,SVM,"rbf, C=1",pca,train_accuracy,0.465479069477166,0.00972004154978869
+hard,classification,SVM,"rbf, C=1",pca,auc_macro_ovr,0.7027634342336108,0.015398021080677582
+hard,classification,SVM,"rbf, C=1",selected,accuracy,0.4089288391652328,0.023450846919670507
+hard,classification,SVM,"rbf, C=1",selected,precision_macro,0.33077238071865855,0.04470940300955344
+hard,classification,SVM,"rbf, C=1",selected,recall_macro,0.3609772997705277,0.022829497325630076
+hard,classification,SVM,"rbf, C=1",selected,train_accuracy,0.44858502488571295,0.007371333431679189
+hard,classification,SVM,"rbf, C=1",selected,auc_macro_ovr,0.724561043450057,0.012340166601934531
+hard,classification,k-NN,"k=41, manhattan",pca,accuracy,0.3808850303077901,0.019661711332482158
+hard,classification,k-NN,"k=41, manhattan",pca,precision_macro,0.3382267175611159,0.04087913503697091
+hard,classification,k-NN,"k=41, manhattan",pca,recall_macro,0.3360319203067158,0.018968968413109806
+hard,classification,k-NN,"k=41, manhattan",pca,auc_macro_ovr,0.696589575392712,0.013110239412714353
+hard,classification,k-NN,"k=41, manhattan",selected,accuracy,0.39610568101497184,0.018659526034918446
+hard,classification,k-NN,"k=41, manhattan",selected,precision_macro,0.34648391838372145,0.028569889918761485
+hard,classification,k-NN,"k=41, manhattan",selected,recall_macro,0.35323793118776364,0.019189791061465088
+hard,classification,k-NN,"k=41, manhattan",selected,auc_macro_ovr,0.7251074374885288,0.013501472128041942
+hard,classification,k-NN,"k=41, manhattan",full (artist folds),accuracy,0.36939769960660557,0.017685061089232554
+hard,classification,k-NN,"k=41, manhattan",full (artist folds),precision_macro,0.3390483867778057,0.03960776894908031
+hard,classification,k-NN,"k=41, manhattan",full (artist folds),recall_macro,0.3272222162928733,0.014573326369139949
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),accuracy,0.39476128599273186,0.022333126512851385
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),precision_macro,0.3442189944055336,0.030918658911060472
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),recall_macro,0.3542716210403883,0.01919298681008211
+hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),train_accuracy,1.0,0.0

@@ -1,0 +1,6 @@
+classifier_genre_a,classifier_genre_b,classifier_confusion_rate,clustering_genre_a,clustering_genre_b,clustering_co_clustering_rate
+hip-hop,latin,0.1917,classical,ambient,0.4837
+classical,ambient,0.1474,edm,latin,0.3161
+hip-hop,edm,0.1215,heavy-metal,edm,0.3155
+jazz,country,0.1084,edm,country,0.3095
+edm,latin,0.0965,country,latin,0.3059

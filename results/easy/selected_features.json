@@ -1,0 +1,16 @@
+{
+  "selected": [
+    "acousticness",
+    "duration_min",
+    "danceability",
+    "valence",
+    "speechiness",
+    "instrumentalness",
+    "energy",
+    "tempo",
+    "loudness"
+  ],
+  "n_selected": 9,
+  "best_forward_accuracy": 0.6249312514640148,
+  "accuracy_all_features": 0.6005734125265128
+}

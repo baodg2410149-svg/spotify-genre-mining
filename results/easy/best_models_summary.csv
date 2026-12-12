@@ -1,0 +1,6 @@
+model,best_setting,acc_full,acc_full_std,acc_pca,acc_pca_std,acc_selected,acc_selected_std,precision_macro,recall_macro,auc_macro_ovr,train_accuracy
+Random Forest / bagging,"RF, 300 trees, m=sqrt(d)",0.6846,0.0166,0.5868,0.0086,0.6676,0.0146,0.6591,0.6509,0.9357,1.0
+SVM,"rbf, C=10",0.6434,0.0135,0.605,0.0087,0.6489,0.0126,0.6156,0.6094,0.9083,0.7676
+k-NN,"k=15, manhattan",0.6199,0.0121,0.5615,0.0043,0.6299,0.0155,0.6003,0.5827,0.9025,
+Decision Tree,"gini, depth=10",0.5685,0.0177,0.5028,0.0099,0.5714,0.0158,0.5392,0.5343,0.8298,0.7656
+Perceptron,default,0.4723,0.0244,0.4009,0.0182,0.4659,0.0254,0.4602,0.4389,0.8167,0.4806

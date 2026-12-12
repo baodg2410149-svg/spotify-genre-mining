@@ -1,0 +1,3 @@
+subset,genres,chance_accuracy,best_clustering_nmi,best_classifier_accuracy,best_classifier_auc
+easy,8,0.125,0.2795,0.6846,0.9357
+hard,6,0.1667,0.0743,0.4372,0.7599

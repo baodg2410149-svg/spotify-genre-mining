@@ -1,0 +1,9 @@
+genre,cluster_coherence,classifier_recall
+classical,0.6501,0.7141
+heavy-metal,0.4216,0.9165
+hip-hop,0.3052,0.6637
+edm,0.4348,0.6522
+jazz,0.5501,0.5352
+country,0.6198,0.562
+latin,0.4226,0.3786
+ambient,0.6641,0.7846
