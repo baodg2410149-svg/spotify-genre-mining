@@ -1,4 +1,4 @@
-"""Step 2 - Exploratory data analysis (owner: Nguyen Phu Nam Hai). Lectures DM2, DM3.
+"""Step 2 - Exploratory data analysis. 
 
 Figures for the slides:
 * genre_counts            how many tracks per genre after cleaning

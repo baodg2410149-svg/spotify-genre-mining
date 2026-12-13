@@ -1,5 +1,5 @@
-"""Step 7 - Cross-analysis (owner: Chu Ngoc Minh Khoi). Links Data Mining and
-Machine Learning: do clustering and classification find the SAME genres hard?
+"""Step 7 - Cross-analysis. Links Data Mining and Machine Learning:
+do clustering and classification find the SAME genres hard?
 
 For every pair of genres (g, h):
   co-clustering rate  s(g,h) = sum_k n(g,k) n(h,k) / (n(g) n(h))

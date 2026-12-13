@@ -1,7 +1,5 @@
 """Step 5 - Clustering. Lecture DM3 Clustering.
 
-Owners: K-means and AHC - Nguyen Sy Nam; DBSCAN and SOM - Vu Anh Quan.
-
 The genre labels are NEVER given to the algorithms. They are only used
 afterwards, by the external indices, to ask: do the clusters match the genres?
 

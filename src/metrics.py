@@ -1,4 +1,4 @@
-"""Clustering evaluation indices (owner: Vu Anh Quan). Lecture DM3 Clustering.
+"""Clustering evaluation indices
 
 Written from the lecture formulas; they reproduce the lecture's 10-object
 example: Acc = 0.9, MI = 6.954, NMI = 0.563, Rand = 0.711, Jaccard = 0.434.

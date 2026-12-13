@@ -6,14 +6,14 @@
     python run_all.py --subsets easy       # one genre set only
 
 Steps, in order:
-    prep      data cleaning, subsets, shared folds, scaling comparison  (Hai)
-    eda       exploratory figures                                         (Hai)
-    pca       PCA from scratch + SVD check                                (Nghia)
-    fs        feature selection: filter, wrapper, embedded                (Nghia)
+    prep      data cleaning, subsets, shared folds, scaling comparison  
+    eda       exploratory figures                                         
+    pca       PCA from scratch + SVD check                                
+    fs        feature selection: filter, wrapper, embedded                
     cluster   K-means, AHC (Nam); DBSCAN, SOM (Quan)
-    classify  k-NN, Perceptron, SVM (Bao); Decision Tree, Random Forest (Khoi)
-    cross     clustering vs classification, easy vs hard                  (Khoi)
-    demo      nearest-track recommender                                   (Hai)
+    classify  k-NN, Perceptron, SVM (Bao); Decision Tree, Random Forest 
+    cross     clustering vs classification, easy vs hard                  
+    demo      nearest-track recommender                                   
 
 Outputs: results/ (CSV, JSON), figures/ (PNG), results/key_numbers.md
 """

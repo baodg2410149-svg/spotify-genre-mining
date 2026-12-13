@@ -1,4 +1,4 @@
-"""Step 4 - Feature selection (owner: Bui Tuan Nghia). Lecture DM2.5.
+"""Step 4 - Feature selection
 
 All three families from the lecture:
 * filters   : variance (on min-max scaled data) and Laplacian score (unsupervised)

@@ -1,4 +1,4 @@
-"""Step 3 - PCA and SVD (owner: Bui Tuan Nghia). Lecture DM3 Statistics & PCA.
+"""Step 3 - PCA and SVD. 
 
 PCA is written from the lecture: centre the data, build the covariance
 matrix, take its eigenvectors, sort by eigenvalue. The result is checked

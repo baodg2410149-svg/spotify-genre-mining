@@ -1,8 +1,4 @@
-"""Step 6 - Classification. Lectures DM4 (k-NN, Perceptron, SVM, validation)
-and DM5 (Decision Tree, bagging, Random Forest).
-
-Owners: k-NN, Perceptron, SVM and the validation set-up - Duong Gia Bao;
-        Decision Tree, bagging, Random Forest - Chu Ngoc Minh Khoi.
+"""Step 6 - Classification.
 
 Every model is evaluated with utils.cv_evaluate on the shared folds, so all
 numbers are directly comparable. Scaling and PCA sit inside a Pipeline and are

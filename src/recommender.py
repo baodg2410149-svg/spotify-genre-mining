@@ -1,4 +1,4 @@
-"""Optional demo (owner: Nguyen Phu Nam Hai). Lecture DM2: similarity measures.
+"""Optional demo
 
 Given a song, list the most similar tracks across ALL 125 genres, once with
 cosine similarity and once with Euclidean distance on standardised audio

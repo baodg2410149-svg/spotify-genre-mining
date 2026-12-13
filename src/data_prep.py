@@ -1,4 +1,4 @@
-"""Step 1 - Data preparation (owner: Nguyen Phu Nam Hai). Lectures DM1, DM2.
+"""Step 1 - Data preparation.
 
 * load and check the raw Kaggle file
 * clean impossible values and missing rows
