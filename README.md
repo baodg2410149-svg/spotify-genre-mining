@@ -41,6 +41,20 @@ Full numbers: [`results/key_numbers.md`](results/key_numbers.md) · Figures: [`f
   <img src="figures/easy/cross_analysis.png" width="80%">
 </p>
 
+<details>
+<summary><b>Figure gallery</b> (click to expand)</summary>
+
+| | |
+|---|---|
+| <img src="figures/easy/pca_scree.png"><br>PCA: variance per component | <img src="figures/easy/wrapper_search.png"><br>Forward and backward feature search |
+| <img src="figures/easy/genre_family_tree.png"><br>Genre family tree (AHC on genre centroids) | <img src="figures/easy/som_maps.png"><br>Self-organizing map |
+| <img src="figures/easy/clustering_scorecard.png"><br>Clustering vs true genres | <img src="figures/easy/model_comparison.png"><br>Classifiers on three feature sets |
+| <img src="figures/easy/confusion_matrix.png"><br>Confusion matrix, Random Forest | <img src="figures/easy_vs_hard.png"><br>Distinct genres vs rock family |
+
+All figures: [`figures/easy/`](figures/easy/), [`figures/hard/`](figures/hard/).
+</details>
+
+
 ---
 
 ## Quick start
@@ -78,6 +92,37 @@ Once they have all run, any step can be rerun on its own.
 </details>
 
 ---
+
+## Reproducing the results
+
+- **Fixed randomness:** every random step uses `SEED = 42` (`src/config.py`): fold assignment,
+  stratified samples (AHC, Laplacian score), K-means starts, SOM training, Random Forest and bagging.
+- **Same folds for every model:** the prep step assigns each track to one of 5 folds
+  (stratified by genre, grouped by song) and stores it in `data/processed/<set>.csv`.
+  Rerunning prep on the same dataset gives the same folds.
+- **Use the full run for reporting.** `--fast` uses smaller grids and samples, so its numbers
+  differ slightly; it is only for checking that everything works.
+- **Library versions matter a little.** Results were produced with the versions installed from
+  `requirements.txt`; other versions of scikit-learn can shift some numbers in the third decimal.
+- **Runtime:** about 6-20 minutes for the full run on a laptop, 3-5 minutes with `--fast`.
+
+## Changing the genre sets
+
+1. Open `src/config.py` and edit `SUBSETS`, e.g.
+   ```python
+   SUBSETS = {
+       "easy": ["classical", "heavy-metal", "hip-hop", "edm"],
+       "hard": ["rock", "alt-rock", "indie", "punk"],
+   }
+   ```
+2. Labels must match the `track_genre` column exactly. All 125 labels and their track counts
+   are listed in `results/raw_genre_counts.csv` after the first run; a misspelled label stops
+   the prep step and prints the valid ones.
+3. Keep the two keys `easy` and `hard`; only change the lists. Each set needs at least 3 genres
+   (the cross-analysis compares genre pairs).
+4. Rerun everything: `python run_all.py`. The results and figures of the previous sets are overwritten.
+
+The features used by the models are set in the same file (`CONTINUOUS`, `BINARY`).
 
 ## Methods
 
