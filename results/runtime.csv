@@ -1,0 +1,9 @@
+step,what,seconds,mode,subsets
+prep,"cleaning, subsets, folds, scaling test",3.2,full,easy hard
+eda,exploratory figures,4.7,full,easy hard
+pca,PCA + SVD check,1.3,full,easy hard
+fs,feature selection,33.6,full,easy hard
+cluster,"K-means, AHC, DBSCAN, SOM",15.3,full,easy hard
+classify,"k-NN, Perceptron, SVM, trees, forests",157.0,full,easy hard
+cross,cross-analysis,1.0,full,easy hard
+demo,recommender demo,0.3,full,easy hard
