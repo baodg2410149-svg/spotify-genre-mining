@@ -192,17 +192,17 @@ Tracks per genre: min 349, max 776.
 - Scaling and PCA fitted on the training folds only (Pipeline).
 - Clustering never sees the labels; genres are used only to score the clusters.
 
-**Measured running time** (mode: full; total 3.6 min)
+**Measured running time** (mode: full; total 3.3 min)
 
 | step | what | seconds | share |
 |---|---|---|---|
-| prep | cleaning, subsets, folds, scaling test | 3.20 | 0.01 |
-| eda | exploratory figures | 4.70 | 0.02 |
-| pca | PCA + SVD check | 1.30 | 0.01 |
-| fs | feature selection | 33.60 | 0.16 |
-| cluster | K-means, AHC, DBSCAN, SOM | 15.30 | 0.07 |
-| classify | k-NN, Perceptron, SVM, trees, forests | 157.00 | 0.73 |
-| cross | cross-analysis | 1.00 | 0.00 |
+| prep | cleaning, subsets, folds, scaling test | 2.70 | 0.01 |
+| eda | exploratory figures | 4.20 | 0.02 |
+| pca | PCA + SVD check | 1.40 | 0.01 |
+| fs | feature selection | 32.20 | 0.16 |
+| cluster | K-means, AHC, DBSCAN, SOM | 15.50 | 0.08 |
+| classify | k-NN, Perceptron, SVM, trees, forests | 141.60 | 0.71 |
+| cross | cross-analysis | 0.80 | 0.00 |
 | demo | recommender demo | 0.30 | 0.00 |
 
 **Theoretical complexity**
