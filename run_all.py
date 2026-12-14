@@ -35,13 +35,13 @@ Pipeline stages (executed in the following order):
         Feature selection using filter, wrapper, and embedded methods
         to identify the most relevant features for model training.
     cluster:
-        Unsupervised learning experiments using K-means and
-        Agglomerative Hierarchical Clustering (AHC) by Nam,
-        as well as DBSCAN and Self-Organizing Maps (SOM) by Quan.
+        Unsupervised learning experiments using K-means,
+        Agglomerative Hierarchical Clustering (AHC), DBSCAN
+        and Self-Organizing Maps (SOM).
     classify:
         Supervised learning experiments using k-Nearest Neighbors
-        (k-NN), Perceptron, and Support Vector Machine (SVM) by Bao,
-        together with Decision Tree and Random Forest classifiers.
+        (k-NN), Perceptron, Support Vector Machine (SVM),
+        Decision Tree and Random Forest classifiers.
     cross:
         Comparative analysis between clustering and classification
         results, including performance differences between easy
@@ -60,6 +60,8 @@ Generated outputs:
     results/key_numbers.md:
         Provides a summary of the most important numerical findings
         and experimental results.
+    results/runtime.csv:
+        Running time of each step (used for the running-time slide).
 
 Note:
     The pipeline is designed to run in a predefined order because
@@ -73,6 +75,10 @@ import os
 import time
 
 STEPS = ["prep", "eda", "pca", "fs", "cluster", "classify", "cross", "demo"]
+WHAT = {"prep": "cleaning, subsets, folds, scaling test", "eda": "exploratory figures",
+        "pca": "PCA + SVD check", "fs": "feature selection", "cluster": "K-means, AHC, DBSCAN, SOM",
+        "classify": "k-NN, Perceptron, SVM, trees, forests", "cross": "cross-analysis",
+        "demo": "recommender demo"}
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -98,6 +104,7 @@ def main():
     all_path = config.RESULTS / "all_results.csv"
     config.RESULTS.mkdir(parents=True, exist_ok=True)
     start = time.time()
+    timings = []
     for step in [s for s in STEPS if s in args.steps]:
         t0 = time.time()
         log(f"===== step: {step} =====")
@@ -109,10 +116,24 @@ def main():
                 old = old[~(old["step"].isin(new["step"].unique()) & old["subset"].isin(args.subsets))]
                 new = pd.concat([old, new], ignore_index=True)
             new.to_csv(all_path, index=False)
-        log(f"step {step} finished in {time.time() - t0:.0f} s")
+        seconds = time.time() - t0
+        timings.append({"step": step, "what": WHAT[step], "seconds": round(seconds, 1),
+                        "mode": "fast" if args.fast else "full", "subsets": " ".join(args.subsets)})
+        log(f"step {step} finished in {seconds:.0f} s")
+    save_runtime(config.RESULTS / "runtime.csv", timings, pd)
     write_key_numbers()
     log(f"All done in {(time.time() - start) / 60:.1f} min. "
         f"See results/key_numbers.md and the figures/ folder.")
+
+
+def save_runtime(path, timings, pd):
+    """Keep one row per step: a rerun of a step replaces its old time."""
+    new = pd.DataFrame(timings)
+    if path.exists():
+        old = pd.read_csv(path)
+        new = pd.concat([old[~old["step"].isin(new["step"])], new], ignore_index=True)
+    new["order"] = new["step"].map({s: i for i, s in enumerate(STEPS)})
+    new.sort_values("order").drop(columns="order").to_csv(path, index=False)
 
 
 if __name__ == "__main__":
