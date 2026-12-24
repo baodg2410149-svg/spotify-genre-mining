@@ -5,5 +5,6 @@ pca,PCA + SVD check,1.4,full,easy hard
 fs,feature selection,32.2,full,easy hard
 cluster,"K-means, AHC, DBSCAN, SOM",15.5,full,easy hard
 classify,"k-NN, Perceptron, SVM, trees, forests",141.6,full,easy hard
+fa,"feature analysis: label, information gain, tree usage, excluded features",38.9,full,easy hard
 cross,cross-analysis,0.8,full,easy hard
 demo,recommender demo,0.3,full,easy hard

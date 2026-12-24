@@ -1,0 +1,13 @@
+feature,ig_rank,tree_rank,folds_where_used,variance_rank,laplacian_rank,forward_rank,backward_rank,rf_rank,l1_rank,mean_rank,kept_by_forward_search
+acousticness,1,1,5,2,4,1,1,1,1,1.5,True
+danceability,4,2,5,7,8,3,2,3,3,4.0,True
+valence,6,3,5,6,7,4,3,5,5,4.875,True
+energy,2,9,5,4,5,7,7,2,4,5.0,True
+instrumentalness,5,4,5,3,3,6,6,8,6,5.125,True
+loudness,3,8,5,8,6,9,9,4,2,6.125,True
+speechiness,7,6,5,11,10,5,4,7,7,7.125,True
+duration_min,8,5,5,12,12,2,5,6,8,7.25,True
+tempo,9,7,5,9,9,8,8,9,10,8.625,True
+mode,12,11,5,1,2,12,12,11,9,8.75,False
+explicit,11,12,4,5,1,10,10,12,11,9.0,False
+liveness,10,10,5,10,11,11,11,10,12,10.625,False

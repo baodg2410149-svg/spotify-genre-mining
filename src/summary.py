@@ -57,6 +57,47 @@ def protocol_section(R):
     return out
 
 
+def feature_analysis_section(R):
+    """Answers for questions on the label and on the features (Q&A backup)."""
+    out = ["## Feature analysis: label and features (Q&A backup)", ""]
+    la = _read(R / "label_analysis.csv")
+    if la is None:
+        return []
+    out += ["**The label (track_genre)**", "", md_table(la), ""]
+    for subset in config.SUBSETS:
+        d = R / subset
+        ig = _read(d / "information_gain.csv")
+        tu = _read(d / "decision_tree_feature_usage.csv")
+        root = _read(d / "decision_tree_root_feature.csv")
+        abl = _read(d / "excluded_feature_ablation.csv")
+        pim = _read(d / "importance_with_popularity.csv")
+        if ig is None or tu is None:
+            continue
+        out += [f"### {subset.capitalize()} set", "",
+                f"Label entropy: {ig.label_entropy_bits.iloc[0]:.2f} bits.", "",
+                "**Information gain of each feature alone**", "",
+                md_table(ig[["feature", "information_gain", "gain_ratio"]]), "",
+                "**What the Decision Tree uses** (mean over 5 folds)", "",
+                md_table(tu[["feature", "tree_importance", "splits_per_tree",
+                             "first_used_at_depth", "folds_where_used"]]), ""]
+        if root is not None:
+            out.append(f"- Root split: {', '.join(f'{r.root_feature} ({r.folds}/5 folds)' for r in root.itertuples())}.")
+        unused = list(tu.loc[tu.folds_where_used == 0, "feature"])
+        out.append(f"- Never used by the tree: {', '.join(unused) if unused else 'none'}.")
+        if abl is not None:
+            out += ["", "**Excluded features added back (Random Forest)**", "",
+                    md_table(abl[["feature_set", "accuracy", "accuracy_std", "change_vs_project"]])]
+        if pim is not None:
+            r = int(pim.loc[pim.feature == "popularity", "rank"].iloc[0])
+            out.append(f"\n- With popularity allowed, it ranks #{r} of {len(pim)} in Random Forest importance.")
+        out.append("")
+    ac = _read(R / "feature_usefulness_across_sets.csv")
+    if ac is not None:
+        out += ["**Useful in both sets, one set, or none** (mean rank over all methods; 1 = best)", "",
+                md_table(ac.rename(columns={ac.columns[0]: "feature"}), floatfmt="{:.1f}"), ""]
+    return out
+
+
 def write_key_numbers():
     R = config.RESULTS
     out = ["# Key numbers for the slides", "",
@@ -142,4 +183,5 @@ def write_key_numbers():
     if ev is not None:
         out += ["## Easy vs hard (slide 9)", "", md_table(ev), ""]
     out += protocol_section(R)
+    out += feature_analysis_section(R)
     (R / "key_numbers.md").write_text("\n".join(out))

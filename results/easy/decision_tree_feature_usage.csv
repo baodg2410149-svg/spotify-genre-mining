@@ -1,0 +1,13 @@
+feature,tree_importance,tree_importance_std,splits_per_tree,first_used_at_depth,folds_where_used,tree_rank
+acousticness,0.3761,0.0063,37.4,0.0,5,1
+danceability,0.107,0.0069,42.6,1.0,5,2
+valence,0.0972,0.0073,40.4,2.8,5,3
+instrumentalness,0.0916,0.0119,24.8,2.2,5,4
+duration_min,0.0839,0.009,37.8,3.0,5,5
+speechiness,0.0726,0.0053,34.8,2.8,5,6
+tempo,0.0462,0.0063,33.4,4.0,5,7
+loudness,0.0423,0.0054,33.0,3.6,5,8
+energy,0.0421,0.007,32.0,4.0,5,9
+liveness,0.0276,0.0041,24.8,4.6,5,10
+mode,0.0119,0.0029,5.8,5.4,5,11
+explicit,0.0015,0.0012,2.0,7.75,4,12

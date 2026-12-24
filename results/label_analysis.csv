@@ -1,0 +1,7 @@
+measure,value
+tracks (rows) after cleaning,"113,842"
+distinct songs (artist + title),"81,061"
+genre labels,114
+songs listed under 2 or more genres,"13,409"
+share of songs with 2 or more genres,16.5%
+most genres for one song,9

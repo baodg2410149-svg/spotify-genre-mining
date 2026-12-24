@@ -1,0 +1,14 @@
+feature,rf_importance,rank
+popularity,0.1752,1
+acousticness,0.1492,2
+energy,0.1013,3
+danceability,0.0926,4
+loudness,0.0865,5
+instrumentalness,0.0762,6
+valence,0.0716,7
+speechiness,0.0706,8
+duration_min,0.0673,9
+tempo,0.049,10
+liveness,0.0405,11
+mode,0.012,12
+explicit,0.0079,13

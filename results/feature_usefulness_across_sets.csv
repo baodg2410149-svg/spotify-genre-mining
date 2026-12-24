@@ -1,0 +1,13 @@
+feature,easy,hard,verdict
+acousticness,1.5,1.88,useful in both sets
+danceability,4.0,4.75,useful in both sets
+valence,4.88,4.62,useful in both sets
+energy,5.0,3.5,useful in both sets
+instrumentalness,5.12,9.0,useful only in easy set
+loudness,6.12,5.75,useful only in hard set
+speechiness,7.12,8.75,weak in both sets
+duration_min,7.25,6.12,weak in both sets
+tempo,8.62,7.88,weak in both sets
+mode,8.75,8.62,weak in both sets
+explicit,9.0,8.25,weak in both sets
+liveness,10.62,8.88,weak in both sets

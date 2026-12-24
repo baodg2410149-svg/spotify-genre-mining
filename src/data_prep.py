@@ -116,7 +116,7 @@ def run(subsets=("easy", "hard")):
     raw = load_raw()
     df, clean_log = clean(raw)
     config.DATA_PROCESSED.mkdir(parents=True, exist_ok=True)
-    # Full cleaned table (all 125 genres) for the recommender demo.
+    # Full cleaned table (all 114 genres) for the recommender demo.
     df[["track_id", "artists", "track_name", "track_genre", "popularity", "song_key"]
        + config.FEATURES].to_csv(config.DATA_PROCESSED / "all_genres.csv", index=False)
     save_csv(pd.DataFrame(clean_log, columns=["step", "rows"]), "cleaning_log")

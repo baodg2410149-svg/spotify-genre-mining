@@ -753,3 +753,33 @@ hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),accu
 hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),precision_macro,0.3442189944055336,0.030918658911060472
 hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),recall_macro,0.3542716210403883,0.01919298681008211
 hard,classification,Ensemble,"RF, 300 trees, m=sqrt(d)",full (artist folds),train_accuracy,1.0,0.0
+easy,feature_analysis,Random Forest,12 features (used in the project),ablation,accuracy,0.6843994570710717,0.016664684018057662
+easy,feature_analysis,Random Forest,12 features (used in the project),ablation,precision_macro,0.6586482021808792,0.017426760146444484
+easy,feature_analysis,Random Forest,12 features (used in the project),ablation,recall_macro,0.6505722935761369,0.01700938675784741
+easy,feature_analysis,Random Forest,"10 audio features (without mode, explicit)",ablation,accuracy,0.6738328792881598,0.017862878991509224
+easy,feature_analysis,Random Forest,"10 audio features (without mode, explicit)",ablation,precision_macro,0.6473772746944986,0.01814789538744853
+easy,feature_analysis,Random Forest,"10 audio features (without mode, explicit)",ablation,recall_macro,0.64013497919265,0.017157624215703472
+easy,feature_analysis,Random Forest,12 + key + time_signature,ablation,accuracy,0.6867269600151455,0.015397754187402777
+easy,feature_analysis,Random Forest,12 + key + time_signature,ablation,precision_macro,0.661357822002987,0.015994935875030467
+easy,feature_analysis,Random Forest,12 + key + time_signature,ablation,recall_macro,0.6527153379497289,0.014884227435231486
+easy,feature_analysis,Random Forest,12 + popularity,ablation,accuracy,0.7838075939456365,0.006909800638101381
+easy,feature_analysis,Random Forest,12 + popularity,ablation,precision_macro,0.7585367357956289,0.004757459704325298
+easy,feature_analysis,Random Forest,12 + popularity,ablation,recall_macro,0.7511580037583908,0.005777016442418232
+easy,feature_analysis,Random Forest,12 + popularity + key + time_signature,ablation,accuracy,0.7812987938121504,0.010451656994667356
+easy,feature_analysis,Random Forest,12 + popularity + key + time_signature,ablation,precision_macro,0.7561221189680468,0.008323825714320316
+easy,feature_analysis,Random Forest,12 + popularity + key + time_signature,ablation,recall_macro,0.7488059198262418,0.01107142127429211
+hard,feature_analysis,Random Forest,12 features (used in the project),ablation,accuracy,0.4359009874128071,0.012630519721083894
+hard,feature_analysis,Random Forest,12 features (used in the project),ablation,precision_macro,0.38995550669685036,0.019656507904346632
+hard,feature_analysis,Random Forest,12 features (used in the project),ablation,recall_macro,0.3934485028929317,0.013350813940721547
+hard,feature_analysis,Random Forest,"10 audio features (without mode, explicit)",ablation,accuracy,0.43509884837537394,0.010371203496037843
+hard,feature_analysis,Random Forest,"10 audio features (without mode, explicit)",ablation,precision_macro,0.3918652411885763,0.021504401810482413
+hard,feature_analysis,Random Forest,"10 audio features (without mode, explicit)",ablation,recall_macro,0.3942847144683755,0.011704841552251216
+hard,feature_analysis,Random Forest,12 + key + time_signature,ablation,accuracy,0.4423145298901209,0.01694816977093239
+hard,feature_analysis,Random Forest,12 + key + time_signature,ablation,precision_macro,0.3953570279783738,0.027827796778068306
+hard,feature_analysis,Random Forest,12 + key + time_signature,ablation,recall_macro,0.40045200019065286,0.01819823679099873
+hard,feature_analysis,Random Forest,12 + popularity,ablation,accuracy,0.5779938313473223,0.011646007122365245
+hard,feature_analysis,Random Forest,12 + popularity,ablation,precision_macro,0.5571025687433216,0.015755071796136614
+hard,feature_analysis,Random Forest,12 + popularity,ablation,recall_macro,0.5580212627987648,0.013025898197315021
+hard,feature_analysis,Random Forest,12 + popularity + key + time_signature,ablation,accuracy,0.5689129177584373,0.01176060608472542
+hard,feature_analysis,Random Forest,12 + popularity + key + time_signature,ablation,precision_macro,0.5487534553875553,0.017549138608682558
+hard,feature_analysis,Random Forest,12 + popularity + key + time_signature,ablation,recall_macro,0.5475856506553196,0.01609336249861773

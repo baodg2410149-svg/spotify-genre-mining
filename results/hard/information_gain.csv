@@ -1,0 +1,13 @@
+feature,label_entropy_bits,information_gain,gain_ratio,ig_rank
+acousticness,2.5401,0.2674,0.0805,1
+energy,2.5401,0.2171,0.0653,2
+danceability,2.5401,0.1322,0.0398,3
+loudness,2.5401,0.132,0.0397,4
+valence,2.5401,0.0621,0.0187,5
+duration_min,2.5401,0.0604,0.0182,6
+liveness,2.5401,0.0319,0.0096,7
+tempo,2.5401,0.0291,0.0088,8
+instrumentalness,2.5401,0.0257,0.0102,9
+speechiness,2.5401,0.0226,0.0068,10
+explicit,2.5401,0.0086,0.0226,11
+mode,2.5401,0.0067,0.0074,12

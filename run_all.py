@@ -42,6 +42,11 @@ Pipeline stages (executed in the following order):
         Supervised learning experiments using k-Nearest Neighbors
         (k-NN), Perceptron, Support Vector Machine (SVM),
         Decision Tree and Random Forest classifiers.
+    fa:
+        Feature analysis: reliability of the genre label, information
+        gain of each feature, which features the Decision Tree splits
+        on, and what happens when the excluded features (popularity,
+        key, time_signature) are added back.
     cross:
         Comparative analysis between clustering and classification
         results, including performance differences between easy
@@ -74,10 +79,12 @@ import argparse
 import os
 import time
 
-STEPS = ["prep", "eda", "pca", "fs", "cluster", "classify", "cross", "demo"]
+STEPS = ["prep", "eda", "pca", "fs", "cluster", "classify", "fa", "cross", "demo"]
 WHAT = {"prep": "cleaning, subsets, folds, scaling test", "eda": "exploratory figures",
         "pca": "PCA + SVD check", "fs": "feature selection", "cluster": "K-means, AHC, DBSCAN, SOM",
-        "classify": "k-NN, Perceptron, SVM, trees, forests", "cross": "cross-analysis",
+        "classify": "k-NN, Perceptron, SVM, trees, forests",
+        "fa": "feature analysis: label, information gain, tree usage, excluded features",
+        "cross": "cross-analysis",
         "demo": "recommender demo"}
 
 def main():
@@ -94,12 +101,13 @@ def main():
 
     import pandas as pd
     from src import (classification, clustering, config, cross_analysis, data_prep,
-                     dim_reduction, eda, feature_selection, recommender)
+                     dim_reduction, eda, feature_analysis, feature_selection, recommender)
     from src.summary import write_key_numbers
     from src.utils import log
 
     modules = {"prep": data_prep, "eda": eda, "pca": dim_reduction, "fs": feature_selection,
-               "cluster": clustering, "classify": classification, "cross": cross_analysis,
+               "cluster": clustering, "classify": classification, "fa": feature_analysis,
+               "cross": cross_analysis,
                "demo": recommender}
     all_path = config.RESULTS / "all_results.csv"
     config.RESULTS.mkdir(parents=True, exist_ok=True)

@@ -1,6 +1,6 @@
 """Optional demo
 
-Given a song, list the most similar tracks across ALL 125 genres, once with
+Given a song, list the most similar tracks across ALL 114 genres, once with
 cosine similarity and once with Euclidean distance on standardised audio
 features. Shows k-NN as a recommender (DM1: recommendation systems).
 

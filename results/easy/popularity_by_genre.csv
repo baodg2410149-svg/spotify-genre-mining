@@ -1,0 +1,9 @@
+track_genre,mean,median,std
+classical,14.37,5.0,18.27
+heavy-metal,26.21,23.0,8.31
+hip-hop,53.34,61.0,26.14
+edm,45.82,59.0,30.52
+jazz,25.51,37.0,25.82
+country,23.97,1.0,28.84
+latin,12.46,0.0,26.63
+ambient,45.88,50.0,15.81

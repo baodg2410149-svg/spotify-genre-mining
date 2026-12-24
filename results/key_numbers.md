@@ -192,16 +192,17 @@ Tracks per genre: min 349, max 776.
 - Scaling and PCA fitted on the training folds only (Pipeline).
 - Clustering never sees the labels; genres are used only to score the clusters.
 
-**Measured running time** (mode: full; total 3.3 min)
+**Measured running time** (mode: full; total 4.0 min)
 
 | step | what | seconds | share |
 |---|---|---|---|
 | prep | cleaning, subsets, folds, scaling test | 2.70 | 0.01 |
 | eda | exploratory figures | 4.20 | 0.02 |
 | pca | PCA + SVD check | 1.40 | 0.01 |
-| fs | feature selection | 32.20 | 0.16 |
-| cluster | K-means, AHC, DBSCAN, SOM | 15.50 | 0.08 |
-| classify | k-NN, Perceptron, SVM, trees, forests | 141.60 | 0.71 |
+| fs | feature selection | 32.20 | 0.14 |
+| cluster | K-means, AHC, DBSCAN, SOM | 15.50 | 0.07 |
+| classify | k-NN, Perceptron, SVM, trees, forests | 141.60 | 0.60 |
+| fa | feature analysis: label, information gain, tree usage, excluded features | 38.90 | 0.16 |
 | cross | cross-analysis | 0.80 | 0.00 |
 | demo | recommender demo | 0.30 | 0.00 |
 
@@ -218,3 +219,139 @@ Tracks per genre: min 349, max 776.
 | SVM (kernel) | training about O(n^2) to O(n^3) | slowest model to train |
 | Decision Tree | O(d n log n) |  |
 | Random Forest | O(T m n log n) | T trees, m features tried per split |
+
+## Feature analysis: label and features (Q&A backup)
+
+**The label (track_genre)**
+
+| measure | value |
+|---|---|
+| tracks (rows) after cleaning | 113,842 |
+| distinct songs (artist + title) | 81,061 |
+| genre labels | 114 |
+| songs listed under 2 or more genres | 13,409 |
+| share of songs with 2 or more genres | 16.5% |
+| most genres for one song | 9 |
+
+### Easy set
+
+Label entropy: 2.96 bits.
+
+**Information gain of each feature alone**
+
+| feature | information_gain | gain_ratio |
+|---|---|---|
+| acousticness | 0.946 | 0.285 |
+| energy | 0.771 | 0.232 |
+| loudness | 0.644 | 0.194 |
+| danceability | 0.513 | 0.154 |
+| instrumentalness | 0.470 | 0.186 |
+| valence | 0.297 | 0.090 |
+| speechiness | 0.282 | 0.085 |
+| duration_min | 0.247 | 0.074 |
+| tempo | 0.127 | 0.038 |
+| liveness | 0.101 | 0.030 |
+| explicit | 0.065 | 0.171 |
+| mode | 0.048 | 0.050 |
+
+**What the Decision Tree uses** (mean over 5 folds)
+
+| feature | tree_importance | splits_per_tree | first_used_at_depth | folds_where_used |
+|---|---|---|---|---|
+| acousticness | 0.376 | 37.400 | 0.000 | 5 |
+| danceability | 0.107 | 42.600 | 1.000 | 5 |
+| valence | 0.097 | 40.400 | 2.800 | 5 |
+| instrumentalness | 0.092 | 24.800 | 2.200 | 5 |
+| duration_min | 0.084 | 37.800 | 3.000 | 5 |
+| speechiness | 0.073 | 34.800 | 2.800 | 5 |
+| tempo | 0.046 | 33.400 | 4.000 | 5 |
+| loudness | 0.042 | 33.000 | 3.600 | 5 |
+| energy | 0.042 | 32.000 | 4.000 | 5 |
+| liveness | 0.028 | 24.800 | 4.600 | 5 |
+| mode | 0.012 | 5.800 | 5.400 | 5 |
+| explicit | 0.002 | 2.000 | 7.750 | 4 |
+
+- Root split: acousticness (5/5 folds).
+- Never used by the tree: none.
+
+**Excluded features added back (Random Forest)**
+
+| feature_set | accuracy | accuracy_std | change_vs_project |
+|---|---|---|---|
+| 12 features (used in the project) | 0.684 | 0.017 | 0.000 |
+| 10 audio features (without mode, explicit) | 0.674 | 0.018 | -0.011 |
+| 12 + key + time_signature | 0.687 | 0.015 | 0.002 |
+| 12 + popularity | 0.784 | 0.007 | 0.099 |
+| 12 + popularity + key + time_signature | 0.781 | 0.011 | 0.097 |
+
+- With popularity allowed, it ranks #1 of 13 in Random Forest importance.
+
+### Hard set
+
+Label entropy: 2.54 bits.
+
+**Information gain of each feature alone**
+
+| feature | information_gain | gain_ratio |
+|---|---|---|
+| acousticness | 0.267 | 0.081 |
+| energy | 0.217 | 0.065 |
+| danceability | 0.132 | 0.040 |
+| loudness | 0.132 | 0.040 |
+| valence | 0.062 | 0.019 |
+| duration_min | 0.060 | 0.018 |
+| liveness | 0.032 | 0.010 |
+| tempo | 0.029 | 0.009 |
+| instrumentalness | 0.026 | 0.010 |
+| speechiness | 0.023 | 0.007 |
+| explicit | 0.009 | 0.023 |
+| mode | 0.007 | 0.007 |
+
+**What the Decision Tree uses** (mean over 5 folds)
+
+| feature | tree_importance | splits_per_tree | first_used_at_depth | folds_where_used |
+|---|---|---|---|---|
+| acousticness | 0.419 | 7.600 | 0.000 | 5 |
+| danceability | 0.135 | 7.400 | 1.000 | 5 |
+| duration_min | 0.101 | 10.400 | 3.000 | 5 |
+| energy | 0.093 | 8.000 | 2.400 | 5 |
+| valence | 0.081 | 7.600 | 2.400 | 5 |
+| loudness | 0.055 | 5.600 | 3.200 | 5 |
+| instrumentalness | 0.048 | 5.400 | 3.200 | 5 |
+| speechiness | 0.028 | 3.400 | 3.600 | 5 |
+| liveness | 0.023 | 3.800 | 4.400 | 5 |
+| tempo | 0.015 | 2.800 | 4.200 | 5 |
+| mode | 0.001 | 0.400 | 4.500 | 2 |
+| explicit | 0.000 | 0.000 | - | 0 |
+
+- Root split: acousticness (5/5 folds).
+- Never used by the tree: explicit.
+
+**Excluded features added back (Random Forest)**
+
+| feature_set | accuracy | accuracy_std | change_vs_project |
+|---|---|---|---|
+| 12 features (used in the project) | 0.436 | 0.013 | 0.000 |
+| 10 audio features (without mode, explicit) | 0.435 | 0.010 | -0.001 |
+| 12 + key + time_signature | 0.442 | 0.017 | 0.006 |
+| 12 + popularity | 0.578 | 0.012 | 0.142 |
+| 12 + popularity + key + time_signature | 0.569 | 0.012 | 0.133 |
+
+- With popularity allowed, it ranks #1 of 13 in Random Forest importance.
+
+**Useful in both sets, one set, or none** (mean rank over all methods; 1 = best)
+
+| feature | easy | hard | verdict |
+|---|---|---|---|
+| acousticness | 1.5 | 1.9 | useful in both sets |
+| danceability | 4.0 | 4.8 | useful in both sets |
+| valence | 4.9 | 4.6 | useful in both sets |
+| energy | 5.0 | 3.5 | useful in both sets |
+| instrumentalness | 5.1 | 9.0 | useful only in easy set |
+| loudness | 6.1 | 5.8 | useful only in hard set |
+| speechiness | 7.1 | 8.8 | weak in both sets |
+| duration_min | 7.2 | 6.1 | weak in both sets |
+| tempo | 8.6 | 7.9 | weak in both sets |
+| mode | 8.8 | 8.6 | weak in both sets |
+| explicit | 9.0 | 8.2 | weak in both sets |
+| liveness | 10.6 | 8.9 | weak in both sets |

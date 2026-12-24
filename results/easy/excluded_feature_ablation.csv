@@ -1,0 +1,6 @@
+feature_set,n_features,accuracy,accuracy_std,change_vs_project
+12 features (used in the project),12,0.6844,0.0167,0.0
+"10 audio features (without mode, explicit)",10,0.6738,0.0179,-0.0106
+12 + key + time_signature,14,0.6867,0.0154,0.0023
+12 + popularity,13,0.7838,0.0069,0.0994
+12 + popularity + key + time_signature,15,0.7813,0.0105,0.0969
