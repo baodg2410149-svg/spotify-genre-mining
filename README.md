@@ -84,10 +84,10 @@ Outputs are written to `results/` (CSV, JSON, `key_numbers.md`) and `figures/` (
 python run_all.py --steps prep eda          # data preparation and EDA only
 python run_all.py --steps cluster           # clustering only (prep and pca must have run once)
 python run_all.py --subsets easy            # distinct-genre set only
-python -m src.recommender "Clair de Lune"   # nearest tracks to a song across all 125 genres
+python -m src.recommender "Clair de Lune"   # nearest tracks to a song across all 114 genres
 ```
 
-Steps run in this order: `prep → eda → pca → fs → cluster → classify → cross → demo`.
+Steps run in this order: `prep → eda → pca → fs → cluster → classify → fa → cross → demo`.
 Once they have all run, any step can be rerun on its own.
 </details>
 
@@ -115,7 +115,7 @@ Once they have all run, any step can be rerun on its own.
        "hard": ["rock", "alt-rock", "indie", "punk"],
    }
    ```
-2. Labels must match the `track_genre` column exactly. All 125 labels and their track counts
+2. Labels must match the `track_genre` column exactly. All 114 labels and their track counts
    are listed in `results/raw_genre_counts.csv` after the first run; a misspelled label stops
    the prep step and prints the valid ones.
 3. Keep the two keys `easy` and `hard`; only change the lists. Each set needs at least 3 genres
@@ -133,6 +133,7 @@ The features used by the models are set in the same file (`CONTINUOUS`, `BINARY`
 - **Clustering:** K-means, AHC (single and complete linkage), DBSCAN, Self-Organizing Map
 - **Clustering evaluation:** accuracy, MI, NMI, Rand, Jaccard, Davies–Bouldin, Dunn
 - **Classification:** k-NN, Perceptron, SVM (linear, polynomial, RBF), Decision Tree, bagging, Random Forest, 5-fold cross-validation
+- **Feature analysis:** how reliable the genre label is, information gain of each feature, which features the Decision Tree splits on, and the effect of adding back the excluded features (popularity, key, time_signature)
 - **Cross-analysis:** genre pairs merged by clustering vs genre pairs confused by the classifier
 
 **Written from scratch:** PCA, K-means, SOM, all clustering indices, Laplacian score, forward and
@@ -167,7 +168,7 @@ backward search, and the cross-analysis. Our indices reproduce the lecture's 10-
 spotify-genre-mining/
 ├── run_all.py            # runs the whole pipeline
 ├── requirements.txt
-├── data/raw/dataset.csv  # Spotify Tracks Dataset (114,000 tracks, 125 genres)
+├── data/raw/dataset.csv  # Spotify Tracks Dataset (114,000 tracks, 114 genres)
 ├── src/
 │   ├── config.py         # paths, seed, genre sets, features
 │   ├── utils.py          # I/O helpers, shared cross-validation
@@ -178,6 +179,7 @@ spotify-genre-mining/
 │   ├── metrics.py        # clustering indices
 │   ├── clustering.py
 │   ├── classification.py
+│   ├── feature_analysis.py
 │   ├── cross_analysis.py
 │   ├── recommender.py
 │   └── summary.py        # writes results/key_numbers.md
@@ -188,8 +190,6 @@ spotify-genre-mining/
 ## Dataset
 
 [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
-by Maharshi Pandya (Kaggle), collected with the Spotify Web API: 114,000 tracks across 125 genres,
-about 1,000 per genre. A copy is included in `data/raw/` so the project runs after cloning.
+by Maharshi Pandya (Kaggle), collected with the Spotify Web API: 114,000 tracks across 114 genres,
+1,000 per genre. A copy is included in `data/raw/` so the project runs after cloning.
 The Hugging Face mirror of the dataset lists a BSD license; all credit for the data goes to its author.
-
-####
